@@ -1,0 +1,150 @@
+{
+  "version": "v18.54k",
+  "decision": "FROZEN_OUT_OF_WINDOW_TRANSPORT_DIAGNOSTIC_ONLY",
+  "parent_j_fit": "9 centers w=0.12 coefficients reproduced exactly, no refitting",
+  "parent_replay_max_ratio_error": 7.181755190543981e-14,
+  "n_cases": 6,
+  "n_xi_per_case": 371,
+  "n_rows": 4452,
+  "n_new_ivps": 0,
+  "n_reoptimized_weights": 0,
+  "xi_domain": [
+    13.05,
+    25.6
+  ],
+  "fit_window": [
+    14.271,
+    14.671
+  ],
+  "by_case": {
+    "autonomous__autonomous": {
+      "single_w0p2": {
+        "min_clock_rate_sampled": 1.678802645237237,
+        "outside_fit_rms_ratio": 1.0498213456009209,
+        "outside_fit_max_ratio": 1.4215133594542473,
+        "outside_fit_fraction_improved": 0.007518796992481203,
+        "outside_fit_fraction_le_0p1": 0.0037593984962406013,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338404377599567
+      },
+      "stitched_9_w0p12": {
+        "min_clock_rate_sampled": 1.6782812420034132,
+        "outside_fit_rms_ratio": 1.4983395242910487,
+        "outside_fit_max_ratio": 3.201045350039377,
+        "outside_fit_fraction_improved": 0.05639097744360902,
+        "outside_fit_fraction_le_0p1": 0.018796992481203006,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338404377599567
+      }
+    },
+    "autonomous__original": {
+      "single_w0p2": {
+        "min_clock_rate_sampled": 1.6788027458363393,
+        "outside_fit_rms_ratio": 1.0498219344285795,
+        "outside_fit_max_ratio": 1.4215424467791309,
+        "outside_fit_fraction_improved": 0.007518796992481203,
+        "outside_fit_fraction_le_0p1": 0.0037593984962406013,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338404555515631
+      },
+      "stitched_9_w0p12": {
+        "min_clock_rate_sampled": 1.678281359955483,
+        "outside_fit_rms_ratio": 1.4983315140519378,
+        "outside_fit_max_ratio": 3.2010300766473923,
+        "outside_fit_fraction_improved": 0.05639097744360902,
+        "outside_fit_fraction_le_0p1": 0.018796992481203006,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338404555515631
+      }
+    },
+    "autonomous__shared": {
+      "single_w0p2": {
+        "min_clock_rate_sampled": 1.6788026955662712,
+        "outside_fit_rms_ratio": 1.0498216401405596,
+        "outside_fit_max_ratio": 1.421527908371196,
+        "outside_fit_fraction_improved": 0.007518796992481203,
+        "outside_fit_fraction_le_0p1": 0.0037593984962406013,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338404466638757
+      },
+      "stitched_9_w0p12": {
+        "min_clock_rate_sampled": 1.6782813009882112,
+        "outside_fit_rms_ratio": 1.4983355267369942,
+        "outside_fit_max_ratio": 3.2010377593749944,
+        "outside_fit_fraction_improved": 0.05639097744360902,
+        "outside_fit_fraction_le_0p1": 0.018796992481203006,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338404466638757
+      }
+    },
+    "original__autonomous": {
+      "single_w0p2": {
+        "min_clock_rate_sampled": 1.6788077947460995,
+        "outside_fit_rms_ratio": 1.0498220501978237,
+        "outside_fit_max_ratio": 1.4215197781294857,
+        "outside_fit_fraction_improved": 0.007518796992481203,
+        "outside_fit_fraction_le_0p1": 0.0037593984962406013,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338424411194784
+      },
+      "stitched_9_w0p12": {
+        "min_clock_rate_sampled": 1.6782795881941306,
+        "outside_fit_rms_ratio": 1.4983439800205136,
+        "outside_fit_max_ratio": 3.2010687789079393,
+        "outside_fit_fraction_improved": 0.05639097744360902,
+        "outside_fit_fraction_le_0p1": 0.018796992481203006,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338424411194784
+      }
+    },
+    "original__original": {
+      "single_w0p2": {
+        "min_clock_rate_sampled": 1.6788079003626006,
+        "outside_fit_rms_ratio": 1.0498226383934468,
+        "outside_fit_max_ratio": 1.4215489119086364,
+        "outside_fit_fraction_improved": 0.007518796992481203,
+        "outside_fit_fraction_le_0p1": 0.0037593984962406013,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.3384245816060263
+      },
+      "stitched_9_w0p12": {
+        "min_clock_rate_sampled": 1.6782797056645882,
+        "outside_fit_rms_ratio": 1.4983359695331215,
+        "outside_fit_max_ratio": 3.2010536416636874,
+        "outside_fit_fraction_improved": 0.05639097744360902,
+        "outside_fit_fraction_le_0p1": 0.018796992481203006,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.3384245816060263
+      }
+    },
+    "original__shared": {
+      "single_w0p2": {
+        "min_clock_rate_sampled": 1.6788078475866834,
+        "outside_fit_rms_ratio": 1.0498223444217896,
+        "outside_fit_max_ratio": 1.421534350316292,
+        "outside_fit_fraction_improved": 0.007518796992481203,
+        "outside_fit_fraction_le_0p1": 0.0037593984962406013,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338424496481569
+      },
+      "stitched_9_w0p12": {
+        "min_clock_rate_sampled": 1.6782796469406986,
+        "outside_fit_rms_ratio": 1.4983399823362569,
+        "outside_fit_max_ratio": 3.2010612562899547,
+        "outside_fit_fraction_improved": 0.05639097744360902,
+        "outside_fit_fraction_le_0p1": 0.018796992481203006,
+        "last_sampled_ratio": 1.0,
+        "min_baseline_norm": 3.338424496481569
+      }
+    }
+  },
+  "scope_limitations": [
+    "Physical trajectories and variational objects are reconstructed from authenticated ancestry through CubicSpline interpolations, not new IVPs.",
+    "Out-of-window is a prediction within inherited xi support, not an extrapolation to unobserved dynamical time.",
+    "Curve shape and component endpoints are finite-grid observations, not continuous interval certificates.",
+    "The frozen stitched fit was optimized on one case only. Cross-case transfer is not a shared physical clock proof.",
+    "Ratio below 1 is improvement, not complete cancellation. A source ratio below 0.1 is at least 90 percent relative norm reduction.",
+    "Positive clock rate at sampled xi points is not a global monotonicity theorem.",
+    "No material constitutive clock, unique selection, or global nonexistence is certified."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": "v18.54s",
+  "files": {
+    "PARENT_PROVENANCE.md": "a4e7a66748dd006e5c2d01d27023788dad2eb0a2069dcf3ad23b6eca907b3f29",
+    "README.md": "34b2c2be1b917f47d3b807b035d936b3daaa1fc94256da7d39558c962c9aa9ae",
+    "SCIENTIFIC_DECISION_RULES.md": "a43aa84af910046df4d50b4e9ca73eae66bb6b663b153db78efa91cf471284d1",
+    "inputs/parent_k_cancellation_connected_components.csv": "c2ac7117c2eb0583467db4e1a18a78bdfc20e0861b72f1dcf6f4fc736e6696ce",
+    "inputs/parent_k_frozen_clock_out_of_window_samples.csv": "b7803b148d3f110376c34862ef159155e6d270906775fa7567db8e785a135aa8",
+    "inputs/parent_k_report.json": "8d5ae42d6704774437e6c6d2ac40b2f77624d1bba0d079cd65a616e99adad4b6",
+    "inputs/physical_anchor_stitched_clock_fit_and_holdout.csv": "63325861222993cb383cd74038fbd0a0d710d28f815f635a93c0fe4df62ead0d",
+    "inputs/physical_anchor_stitched_clock_samples.csv": "971e7ee9d9b386a536afd67075dc8d4ffe77d4e1c704cc57af5f6e77a57f4cfc",
+    "inputs/v18_54i_fix1_authenticated_server_sendback.zip": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+    "inputs/v18_54r_authenticated_server_sendback.zip": "ebcf324988d71bedd38db7ff4767b2fadfaa871b34726f612c116b6a026061cf",
+    "inputs_config.json": "c2a0ef28a75725b035a2674e276e851c69210d0b15bd7c21a1f896c354fad9ce",
+    "scripts/clock_curvature_i.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/clock_j.py": "7eeaa6e21e84ff30f0d1edc6f2f6602cccbf87677c927a47751c19c02cad7f94",
+    "scripts/geometry_i_verified.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/package_sendback.py": "779ec353f5a345ffd44fa24cc489632fbb0b7bf81183c957d7ff5162dd1b596e",
+    "scripts/parent_i.py": "7f83ddc4cd02d99b93b72b448c4fcc15d43da9d65c64c69e1d4829d43652e4ae",
+    "scripts/parent_m.py": "15a9046435eefbc8b02b8ef72115bf163ec22005f4178ecbe12c2e58d576d4b1",
+    "scripts/run_audit.py": "63aaa317880856648d396921fad9fd5945885c8a73235c5b90f62317178a4996",
+    "scripts/run_on_server.sh": "b5959adde54792d14fd6d1e110b2a77c36e96bee84b9a1ec25946eae846134f8",
+    "scripts/trajectory_j.py": "86f7487b595f32a18b594fa649d8d88a57933894f8815cb7b519aab6450a3bb8",
+    "scripts/verify_manifest.py": "e5f8da534df840bd02ecb3380ce35325f4df02d799ac90c7521f5445db76b7d6"
+  }
+}
