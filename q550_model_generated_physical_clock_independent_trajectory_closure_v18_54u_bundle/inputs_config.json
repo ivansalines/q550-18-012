@@ -1,0 +1,26 @@
+{
+  "version": "v18.54u",
+  "xi_start": 13.05,
+  "xi_end": 25.6,
+  "anchor_xi": 14.471,
+  "parent_i_filename": "v18_54i_fix1_authenticated_server_sendback.zip",
+  "parent_i_sha256": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+  "parent_s_filename": "v18_54s_authenticated_server_sendback.zip",
+  "parent_s_sha256": "9f634143b620466269970c533180894316c61994918817ccaed5b1129a5360a5",
+  "horizons": [
+    0.05,
+    0.1,
+    0.25
+  ],
+  "steps": [
+    0.01,
+    0.005,
+    0.0025
+  ],
+  "cases": [
+    "original__shared",
+    "autonomous__autonomous"
+  ],
+  "parent_t_filename": "v18_54t_authenticated_server_sendback.zip",
+  "parent_t_sha256": "6316faf3d52bb951124d86775f9d9316009f0d041148669c073ebc0021cde543"
+}

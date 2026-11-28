@@ -1,0 +1,13 @@
+{
+  "version": "v18.54u",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "4c98d3ab4c6e4067436ac6bd86f4e9109f4f2c6e4282d40f6ce13dd53b9a97f5",
+    "results/clock_rate_independence.png": "13f98e1190eb3f9aa6af7b54dee148b2f8b9dd66c4a2a3b3ea6e91d369da676a",
+    "results/independent_clock_trajectory_reconstruction.csv": "0d5b7f9406c75c94aad93d721123cb768001f834ef24341019dc0730614c24f6",
+    "results/model_clock_local_rate_comparison.csv": "b88a37d7493bf33425022c8a2f17ef0c4b0955a34dd880900ef700b8bfafddba",
+    "results/phase_source_dependence.png": "1933d787851c2d906dc0b20f8e161ae2d8b0bc7e011fd9e43780a5be7569aa9d",
+    "results/physical_derivative_raw_vs_scaled.png": "7c80c9290108ac92a30a1f92f2013a54e484e3ea301bd746af17d7eaeb20e629",
+    "results/report.json": "c76dd4bd47f5ffd9444d990d045987b743a601dd99c54c7146da2e38411f1e42",
+    "results/trajectory_closure_model_clock.png": "6ac74a8bfd269a43983e2c1ed6948468e070c9fe4d05198377c48f770bd60d54"
+  }
+}
