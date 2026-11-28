@@ -1,0 +1,13 @@
+{
+  "version": "v18.54t",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "465f2435b0f9ea4c143457151044f22432e4d6e267795453502687178abd81f2",
+    "results/clock_rate_comparison.png": "8ca898345da811b8ee8e1195ac93c3cf48d2a65d5988c7afd1d02da6990d7290",
+    "results/clock_time_scaling_derivative_audit.csv": "74e98dbf4cca61ff04f87a13950b3fff6bf5acb1d6ce34cc1befe9694e97bee0",
+    "results/forward_clock_consistent_trajectory_replay.csv": "fbad4752381edacf7eef3af480e96bcec5453c33c860cb52071a17615e18a864",
+    "results/physical_derivative_defect.png": "98ba017b1568e51000e3a686f3dc9534b0748c3eb9255bf43e2b01a53168db11",
+    "results/report.json": "0bd9dac490d5783131d213bd3c17b413786e0ad3d19d207182e20b0d137e6c4e",
+    "results/scalar_reparametrization_obstruction.png": "750364127dfe9f432dde7698521caacffab4677261f517c6cf7e6a4480603476",
+    "results/trajectory_closure_comparison.png": "93c4d592d41b33de58ca803473500e78107c362bebac36b7f1b3312acd982518"
+  }
+}

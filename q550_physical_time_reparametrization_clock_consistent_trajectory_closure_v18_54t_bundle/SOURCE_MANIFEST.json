@@ -1,0 +1,27 @@
+{
+  "version": "v18.54t",
+  "files": {
+    "PARENT_PROVENANCE.md": "50722373c939ce4bb85d73d962dc6ccd3e3b381057fbacfdbbfa6be685e932f0",
+    "README.md": "c0f2b58986919047012b4782bd102fdbf69afea2103af94d5fa97ca842aa5bc0",
+    "SCIENTIFIC_DECISION_RULES.md": "6557e47b1093c7d11b4e9d748684d7121a6cd4fed316f7f62c1804d58fe43097",
+    "inputs/parent_k_cancellation_connected_components.csv": "c2ac7117c2eb0583467db4e1a18a78bdfc20e0861b72f1dcf6f4fc736e6696ce",
+    "inputs/parent_k_frozen_clock_out_of_window_samples.csv": "b7803b148d3f110376c34862ef159155e6d270906775fa7567db8e785a135aa8",
+    "inputs/parent_k_report.json": "8d5ae42d6704774437e6c6d2ac40b2f77624d1bba0d079cd65a616e99adad4b6",
+    "inputs/physical_anchor_stitched_clock_fit_and_holdout.csv": "63325861222993cb383cd74038fbd0a0d710d28f815f635a93c0fe4df62ead0d",
+    "inputs/physical_anchor_stitched_clock_samples.csv": "971e7ee9d9b386a536afd67075dc8d4ffe77d4e1c704cc57af5f6e77a57f4cfc",
+    "inputs/v18_54i_fix1_authenticated_server_sendback.zip": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+    "inputs/v18_54r_authenticated_server_sendback.zip": "ebcf324988d71bedd38db7ff4767b2fadfaa871b34726f612c116b6a026061cf",
+    "inputs/v18_54s_authenticated_server_sendback.zip": "9f634143b620466269970c533180894316c61994918817ccaed5b1129a5360a5",
+    "inputs_config.json": "cad7ed0bd753b534828417377ce123fbec186ceb19c9bd9335e300f722113f95",
+    "scripts/clock_curvature_i.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/clock_j.py": "7eeaa6e21e84ff30f0d1edc6f2f6602cccbf87677c927a47751c19c02cad7f94",
+    "scripts/geometry_i_verified.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/package_sendback.py": "e34bb221ee598d5d32d0763b3b48033c7d56b5d56f52cbb163b933b23d0784c2",
+    "scripts/parent_i.py": "7f83ddc4cd02d99b93b72b448c4fcc15d43da9d65c64c69e1d4829d43652e4ae",
+    "scripts/parent_m.py": "15a9046435eefbc8b02b8ef72115bf163ec22005f4178ecbe12c2e58d576d4b1",
+    "scripts/run_audit.py": "9b0d93783066a2852b4673aecac52bca36e90385ecbda78c87705ce6379c4983",
+    "scripts/run_on_server.sh": "b5959adde54792d14fd6d1e110b2a77c36e96bee84b9a1ec25946eae846134f8",
+    "scripts/trajectory_j.py": "86f7487b595f32a18b594fa649d8d88a57933894f8815cb7b519aab6450a3bb8",
+    "scripts/verify_manifest.py": "dc9617726a9001affac92c3c5ddab3e86aff84b1f7e0b183e1ab87259792fd01"
+  }
+}
