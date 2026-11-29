@@ -1,0 +1,44 @@
+{
+  "version": "v18.54z",
+  "classification": "AUTHENTICATED_BIVECTOR_SOURCE_CONVENTION_RECONCILED_PHASE_COUNTERFACTUAL_DIAGNOSTIC_ONLY",
+  "parent_y_authenticated": true,
+  "parent_i_authenticated": true,
+  "source_space": "historical g10 is rate * sqrt(2) * wedge_5D(q, potential+phase_coupling), 10 antisymmetric components",
+  "incompatible_comparison": "rate * material_rhs is a 10-vector of internal derivatives, not a wedge-source 10-vector",
+  "source_map_source_sha256": "fdc0bbb9185536cef8ef9e9a23f72ebefc90f1ae561bb8e837bed694c8a40b66",
+  "case_summaries": [
+    {
+      "case": "original__shared",
+      "sampled_nodes": 65,
+      "maximum_reconciled_baseline_residual": 7.687183445998411e-10,
+      "median_reconciled_baseline_residual": 7.371119305432355e-10,
+      "maximum_wrong_space_residual": 1.3817812837076597,
+      "median_wrong_space_residual": 1.190967496682187,
+      "max_relative_reconciled_closure": 1.4816831640155535e-09,
+      "derivative_max_rel_error_mid_stencil": 1.6666725776041483e-07,
+      "median_phase_sensitivity": 0.6182553629671103,
+      "source_reconciliation_pass": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "sampled_nodes": 65,
+      "maximum_reconciled_baseline_residual": 7.780398217073961e-10,
+      "median_reconciled_baseline_residual": 7.45988774983224e-10,
+      "maximum_wrong_space_residual": 1.3820648192635487,
+      "median_wrong_space_residual": 1.1910328705485491,
+      "max_relative_reconciled_closure": 1.4995813510277168e-09,
+      "derivative_max_rel_error_mid_stencil": 1.666672631599897e-07,
+      "median_phase_sensitivity": 0.6181359230234508,
+      "source_reconciliation_pass": true
+    }
+  ],
+  "no_new_ivps": true,
+  "no_phase_fit": true,
+  "scientific_limits": [
+    "Matched source convention at sampled authenticated nodes is a computational identity and does not prove a new constitutive phase equation.",
+    "Phase is still an explicit external argument in the historical material_rhs.",
+    "The counterfactual is frozen-state only: no physical orbit is re-integrated after phase perturbation.",
+    "The matched wedge-source omits portions of the full material force (e.g. dissipation and barrier) by definition.",
+    "Source closure at zero delta must pass before counterfactual amplitudes can be interpreted."
+  ]
+}

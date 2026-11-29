@@ -1,0 +1,3 @@
+case,sampled_nodes,maximum_reconciled_baseline_residual,median_reconciled_baseline_residual,maximum_wrong_space_residual,median_wrong_space_residual,max_relative_reconciled_closure,derivative_max_rel_error_mid_stencil,median_phase_sensitivity,source_reconciliation_pass
+original__shared,65,7.687183445998411e-10,7.371119305432355e-10,1.3817812837076597,1.190967496682187,1.4816831640155535e-09,1.6666725776041483e-07,0.6182553629671103,True
+autonomous__autonomous,65,7.780398217073961e-10,7.45988774983224e-10,1.3820648192635487,1.1910328705485491,1.4995813510277168e-09,1.666672631599897e-07,0.6181359230234508,True

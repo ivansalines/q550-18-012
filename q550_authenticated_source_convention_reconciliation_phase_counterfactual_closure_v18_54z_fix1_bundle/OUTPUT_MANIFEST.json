@@ -1,0 +1,17 @@
+{
+  "version": "v18.54z",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "175e0d6b13856899a5b1115c294b66375136bfb82dc07222058a15dffc61e531",
+    "results/autonomous__autonomous_phase_counterfactual_closure.png": "561d789503d802e846e944321c6812379f7e9f49c22b0d6b42d6af1701b505fe",
+    "results/autonomous__autonomous_phase_derivative_convergence.png": "f2f68f0469d7f138df63daf67c30cb947e1d48257138a5f3ff0efb1be75b5a3f",
+    "results/autonomous__autonomous_source_reconciliation.png": "20b6835f114497d739bc0d809c5b67002071ed3a642ea2ab1ca85756cf8224ad",
+    "results/case_summary.csv": "885f4a632fe2ce7c8ef6c1ffe5556ad0fa56adf9f36630f42cb7dc6a10925bae",
+    "results/original__shared_phase_counterfactual_closure.png": "256c9e7d28b9492982da49b8bef3e5a98d3f0129d5d2039ac2f405b7bb8cbea7",
+    "results/original__shared_phase_derivative_convergence.png": "67faa00675f357f730d16b9e7ce180fefa80f537b58bc4a4ecd512c07af0c07e",
+    "results/original__shared_source_reconciliation.png": "dfbf8404ce02af1dfaefd5cfe2d3b1007c2cf09e4b6c1cac8183211f64b75949",
+    "results/phase_derivative_stencil_controls.csv": "50ff0d4aee0621af7f0664cc823f778f002810fa461493ebb84619f7c7dca96e",
+    "results/reconciled_phase_counterfactuals.csv": "cf34594d9ea5f71413a08cf684a763c2a306895f2d41d3ef992aa227ed889b28",
+    "results/report.json": "68321cf16f6c7087b56e8e1d0702c69dea8d1efbbc3281bc4b4b8c88571b7246",
+    "results/source_convention_reconciliation_nodes.csv": "5cd63b01668fb04e9511f34e2205415826e67d8a34d532d6c513c2ecbb8adbbd"
+  }
+}
