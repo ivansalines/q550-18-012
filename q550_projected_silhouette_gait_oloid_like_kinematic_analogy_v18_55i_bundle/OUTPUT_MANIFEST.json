@@ -1,0 +1,26 @@
+{
+  "version": "v18.55i",
+  "hash_algorithm": "sha256",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "ffe0e7feb886aaa7079c74d261722e8cbaef9f6c3b04239b4d8a95a776abf834",
+    "results/STATIC_OLOID_CONSTRUCTION_REFERENCE_NOT_ROLLING.png": "e494df87f6f63f586bf0c404a3a62af1b1722448be97fcc4d338205bd30a1608",
+    "results/autonomous__autonomous_gait_events_vs_overlap.png": "f756506219cc56243f5565f2450e1222fb2e807aef44f980d6234f5d743834b6",
+    "results/autonomous__autonomous_projection_aliasing_check.png": "a0374b47f3886a73296b0e3e161dab1b15d5085fe8024c60cda6e14eff158eca",
+    "results/autonomous__autonomous_projective_silhouette_rings.png": "2b7ce655edb5fdc328518aebc20b4544eb1fd7397b337b30fe21c2ad8e8a9a40",
+    "results/autonomous__autonomous_projective_silhouette_tube.png": "c687e7da2ffabdde987ef45d3a1675ca60b20b2b4816cb8d78e63809d9fd5e13",
+    "results/autonomous__autonomous_view_sensitivity_shape_profiles.png": "dc357bb2f55d197ec52f1a9d7578c06e0eec5554bca2bb1c89af67d73c0cf3af",
+    "results/intrinsic_5d_plane_return_and_lag.csv": "e7ee473d8ed54429aec434fb97e9a5869690531f21ab1337f45dfbfc67c2f2c8",
+    "results/original__shared_gait_events_vs_overlap.png": "5e501b1053dfb8e7c4ebfea7004c47691b72aa989cab6079ce89034806eaffca",
+    "results/original__shared_projection_aliasing_check.png": "7cafff264aa4dd791d088f5944a47e4bcf60992a04a0680097eaefe799b32fce",
+    "results/original__shared_projective_silhouette_rings.png": "f7c2d8809bda78a23fc8d344bc487f0595a6257cfc57eef7568f816ceac83fe2",
+    "results/original__shared_projective_silhouette_tube.png": "2f0aa401003f09cdab630b4030e4b105d6bd6dca476d2c3f11b89ee78f3b0441",
+    "results/original__shared_view_sensitivity_shape_profiles.png": "a1cbb3b5ef0e41f6301a9ec4b4a1014f8799f6d944683d27c1bc82eb0cb9dcf0",
+    "results/projected_gait_geometry_nodes.csv": "9a84ea31e3ca913840d3524b87e89f13f2a32e13f501e08c30faa6c7050b29e7",
+    "results/projection_aliasing_pairs.csv": "89d021a013f90df019f1252d306a1caab3320be53db7a0d005adbcee229f190f",
+    "results/projection_basis_five_d.csv": "98fa452e60ef6b652132643d9a183a18d7b075c7c875e8adc5ceb15b43810437",
+    "results/projection_view_sensitivity.csv": "86f91f37b66527d754a36eea8afcc88b6e19b2633b7937abfa0215ac743e2f53",
+    "results/report.json": "4ba163c68b24cef532aad303d524fdbce0cbc1b14d16ba2166749cba53229519",
+    "results/silhouette_event_grid_stability.csv": "596a6b04480b548e7f5814f2f4ad95c74646987af46bf5829ab673c93f9712aa",
+    "results/silhouette_gait_events.csv": "659aed16892b7c6b62bb18ac3bed668eebfe10e9d9ba4b0a8e4c2744a240829e"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "version": "v18.55i",
+  "classification": "PROJECTED_SILHOUETTE_GAIT_OLOID_LIKE_KINEMATIC_ANALOGY_NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_h_output_manifest_verified": true,
+  "physics_source_recomputed_from_authenticated_model": true,
+  "inherited_h_source_sha_verified": true,
+  "return_type": "projective versus intrinsic 5D plane comparison",
+  "explicit_oloid_similarity_certificate": "NOT_TESTABLE_FROM_5D_PLANE_SHADOWS",
+  "no_ground_contact_surface_or_no_slip_data": true,
+  "reference_silhouette_5d_retained_fraction": 0.7360414779047174,
+  "reference_case": "original__shared",
+  "model_frame_cases": [
+    {
+      "case": "original__shared",
+      "view": "tilt_00deg",
+      "reference_retained_fraction": 0.7360414779047174,
+      "primary_event_count": 2,
+      "primary_event_xi": [
+        16.5,
+        20.3125
+      ],
+      "grids_129_257_matched_count": 4,
+      "grids_total_comparisons": 4,
+      "max_intrinsic_principal_angle_over_overlap_event_pairs_deg": 81.00290336121104
+    },
+    {
+      "case": "original__shared",
+      "view": "tilt_15deg",
+      "reference_retained_fraction": 0.7360414779047174,
+      "primary_event_count": 2,
+      "primary_event_xi": [
+        16.46875,
+        20.328125
+      ],
+      "grids_129_257_matched_count": 4,
+      "grids_total_comparisons": 4,
+      "max_intrinsic_principal_angle_over_overlap_event_pairs_deg": 81.00290336121104
+    },
+    {
+      "case": "original__shared",
+      "view": "tilt_30deg",
+      "reference_retained_fraction": 0.7360414779047174,
+      "primary_event_count": 2,
+      "primary_event_xi": [
+        16.421875,
+        20.34375
+      ],
+      "grids_129_257_matched_count": 4,
+      "grids_total_comparisons": 4,
+      "max_intrinsic_principal_angle_over_overlap_event_pairs_deg": 81.00290336121104
+    },
+    {
+      "case": "original__shared",
+      "view": "tilt_90deg",
+      "reference_retained_fraction": 0.7360414779047174,
+      "primary_event_count": 1,
+      "primary_event_xi": [
+        18.359375
+      ],
+      "grids_129_257_matched_count": 2,
+      "grids_total_comparisons": 2,
+      "max_intrinsic_principal_angle_over_overlap_event_pairs_deg": 81.00290336121104
+    },
+    {
+      "case": "autonomous__autonomous",
+      "view": "tilt_00deg",
+      "reference_retained_fraction": 0.7360414779047174,
+      "primary_event_count": 2,
+      "primary_event_xi": [
+        16.5,
+        20.3125
+      ],
+      "grids_129_257_matched_count": 4,
+      "grids_total_comparisons": 4,
+      "max_intrinsic_principal_angle_over_overlap_event_pairs_deg": 81.00337429583747
+    },
+    {
+      "case": "autonomous__autonomous",
+      "view": "tilt_15deg",
+      "reference_retained_fraction": 0.7360414779047174,
+      "primary_event_count": 2,
+      "primary_event_xi": [
+        16.46875,
+        20.328125
+      ],
+      "grids_129_257_matched_count": 4,
+      "grids_total_comparisons": 4,
+      "max_intrinsic_principal_angle_over_overlap_event_pairs_deg": 81.00337429583747
+    },
+    {
+      "case": "autonomous__autonomous",
+      "view": "tilt_30deg",
+      "reference_retained_fraction": 0.7360414779047174,
+      "primary_event_count": 2,
+      "primary_event_xi": [
+        16.421875,
+        20.34375
+      ],
+      "grids_129_257_matched_count": 4,
+      "grids_total_comparisons": 4,
+      "max_intrinsic_principal_angle_over_overlap_event_pairs_deg": 81.00337429583747
+    },
+    {
+      "case": "autonomous__autonomous",
+      "view": "tilt_90deg",
+      "reference_retained_fraction": 0.7360414779047174,
+      "primary_event_count": 1,
+      "primary_event_xi": [
+        18.359375
+      ],
+      "grids_129_257_matched_count": 2,
+      "grids_total_comparisons": 2,
+      "max_intrinsic_principal_angle_over_overlap_event_pairs_deg": 81.00337429583747
+    }
+  ],
+  "limitations": [
+    "Projected ellipses are shadows of unit circles in model-derived 5D planes; not material surfaces or physical 3D oloid geometry.",
+    "An oloid is the convex hull of two perpendicular congruent circles with crossing-center condition; the present data cannot establish its no-slip rolling gait.",
+    "The four display views are measurements of the SAME model trajectory; they are not independent physical replications.",
+    "Similarity and interval measurements depend on view and smoothing; their persistence must be assessed, not assumed.",
+    "Intrinisic Grassmann principal-angle separations can expose same-looking shadows with different 5D postures.",
+    "No new dynamical field, constitutive law, mechanical contact, causal regeneration, or viscosity conclusion."
+  ],
+  "reference_publications": [
+    {
+      "authors": "Dirnboeck & Stachel",
+      "year": 1997,
+      "title": "The Development of the Oloid",
+      "url": "https://www.geometrie.tuwien.ac.at/stachel/jgg0113.pdf"
+    },
+    {
+      "authors": "Kuleshov et al.",
+      "year": 2011,
+      "title": "Motion of the oloid on the horizontal plane",
+      "url": "https://nd.ics.org.ru/nd1104006/"
+    }
+  ]
+}

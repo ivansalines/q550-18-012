@@ -1,0 +1,7 @@
+case,view,correlation_of_anisotropy_with_reference,rms_anisotropy_difference,interpretation
+original__shared,tilt_15deg,0.9971462021943726,0.032950963311340314,"projection perturbation, not physical gauge change"
+original__shared,tilt_30deg,0.9866337977636039,0.08462505358193444,"projection perturbation, not physical gauge change"
+original__shared,tilt_90deg,0.3417009778005812,0.5821691634647823,"projection perturbation, not physical gauge change"
+autonomous__autonomous,tilt_15deg,0.9971464659471502,0.03295032378245969,"projection perturbation, not physical gauge change"
+autonomous__autonomous,tilt_30deg,0.986634682096466,0.08462431801215825,"projection perturbation, not physical gauge change"
+autonomous__autonomous,tilt_90deg,0.34163170228443607,0.5821792522476739,"projection perturbation, not physical gauge change"
