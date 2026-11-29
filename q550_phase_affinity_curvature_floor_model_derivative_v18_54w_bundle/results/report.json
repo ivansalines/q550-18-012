@@ -1,0 +1,61 @@
+{
+  "version": "v18.54w",
+  "classification": "RECONSTRUCTED_PHASE_AFFINITY_AND_NUMERICAL_FLOOR_DIAGNOSTIC_ONLY",
+  "parent_v_verified": true,
+  "parent_i_verified": true,
+  "summary": [
+    {
+      "case": "original__shared",
+      "n_derivative_checks": 45,
+      "n_affinity_nodes": 201,
+      "max_abs_secant_residual": 6.68153532501492e-10,
+      "max_abs_global_fit_residual": 4.055360491861393e-10,
+      "max_abs_curvature_stable_step_band": 3.9968028886505635e-09,
+      "median_curvature_stable_step_band": 7.706181372037059e-10,
+      "max_abs_curvature_full_step_sweep": 2.2204460492503127e-05,
+      "max_slope_disagreement": 7.401490531577792e-11,
+      "phase_range": [
+        -4.965391055530911,
+        -11.720254377901137
+      ]
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_derivative_checks": 45,
+      "n_affinity_nodes": 201,
+      "max_abs_secant_residual": 6.764189208752214e-10,
+      "max_abs_global_fit_residual": 4.104938611249054e-10,
+      "max_abs_curvature_stable_step_band": 5.255055649892408e-09,
+      "median_curvature_stable_step_band": 6.044547578514741e-10,
+      "max_abs_curvature_full_step_sweep": 3.7007434154171876e-05,
+      "max_slope_disagreement": 1.7763568394002505e-10,
+      "phase_range": [
+        -4.965370025277252,
+        -11.720233347638846
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "case": "original__shared",
+      "phase_callable_type": "CubicSpline",
+      "phase_callable_repr": "<scipy.interpolate._cubic.CubicSpline object at 0x7f9f042a0d70>",
+      "source": "UNAVAILABLE",
+      "phase_source_module": "/tmp/Q550_v1854a_z_5zv9ir8q/scripts/run_audit.py"
+    },
+    {
+      "case": "autonomous__autonomous",
+      "phase_callable_type": "CubicSpline",
+      "phase_callable_repr": "<scipy.interpolate._cubic.CubicSpline object at 0x7f9f042c6c90>",
+      "source": "UNAVAILABLE",
+      "phase_source_module": "/tmp/Q550_v1854a_z_5zv9ir8q/scripts/run_audit.py"
+    }
+  ],
+  "caution": "This analysis interrogates the recovered phase callable, not an independently model-derived phase ODE. Spline and fit choices may impose affinity.",
+  "no_certificates": [
+    "constitutive affine phase equation",
+    "autonomous phase dynamics",
+    "material memory",
+    "global physical phase linearity"
+  ]
+}

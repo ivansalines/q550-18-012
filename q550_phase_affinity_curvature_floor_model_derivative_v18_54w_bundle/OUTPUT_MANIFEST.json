@@ -1,0 +1,16 @@
+{
+  "version": "v18.54w",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "17f10c7ddd963b2f4366f972d9fc25e53513c04bcefb5c93596883d67fa208d8",
+    "results/autonomous__autonomous_curvature_method_disagreement.png": "86c9728440e9eae12352d7184ea5f00a26c4676d7744bf6f4f29ad50343ee959",
+    "results/autonomous__autonomous_curvature_step_sweep.png": "f08db4eab7280ac2468a7a49bd0b97162884f7942debc86400bab86ce46a625e",
+    "results/autonomous__autonomous_global_affinity_residual.png": "2282291df09b1899761180a5021ac3011bc3704dd003d40d20b717ae5cc28584",
+    "results/original__shared_curvature_method_disagreement.png": "e79a7a4a6478732a2dfdbac093ff9a238e033f269f5d11dbba64015d9c8216d4",
+    "results/original__shared_curvature_step_sweep.png": "4423dfb9338081d1de4cd79be684423d9243d2d9ab4e98132c74f4e439c4aad3",
+    "results/original__shared_global_affinity_residual.png": "068fed95d9d69fb2661d00adf67bc7b793ee270d73a7359ef8dad286a1722c7b",
+    "results/pchip_curvature_control.png": "b840bb4306cff4e442d04c9ad49241b3236e967bd16efe31d7f61a4c52b97772",
+    "results/phase_affinity_scan.csv": "a80e037e9bda29e24480040178488d9b9c3da0cce2c4ace3e7a5e8e51b8b2b0b",
+    "results/phase_curvature_step_sweep.csv": "5af85f9d64c707db6a547464d87058b15ead8cc4dccc6c973eed0da82415e1d5",
+    "results/report.json": "415b902e1e3ccfeb11d087ae5b12599b854e73d78b15073f82d805a1c217ba07"
+  }
+}
