@@ -1,0 +1,18 @@
+{
+  "version": "v18.55c",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "baf1e817d7eac2a8df6f69fd81630e01b3e99ad012d55d300f724b8a72ca1fb1",
+    "results/autonomous__autonomous_cross_gram_components.png": "86f872a47c24e56055ab9322e1185c859f323ee503ed158e6bde1a2281821590",
+    "results/autonomous__autonomous_intrinsic_decomposition.png": "5b2807a1d6e500abd1b833adca22912aa7c3ea47a5c57da4119a68147b709ff0",
+    "results/autonomous__autonomous_plane_principal_angles.png": "34abcd6b22b44ef76f0b72e7280daf390f880dcb6d9ce8729529b2985052baf6",
+    "results/autonomous__autonomous_sampling_convergence.png": "c3b68dbbcf290223af5edf9736e1ad2f5837026e84c482b88457849316b26b96",
+    "results/common_embedding_plane_edges.csv": "bb8f818314999ef2c387bf4ee03848d56b1fd644d0a1cf012b63fa7893abe950",
+    "results/intrinsic_bivector_nodes.csv": "6acc583b5ec7d93ff01ee863871bd990c14cf025c97fc3aa7586f0ac706add82",
+    "results/original__shared_cross_gram_components.png": "d9253288504895c138cfe1ecf06298179fe46c3ebc10cc930232af804d00d2c3",
+    "results/original__shared_intrinsic_decomposition.png": "054ab6cb3c4099d1e94191d1da4ec35ccf172f8f44cab58e52a9c850e702eb02",
+    "results/original__shared_plane_principal_angles.png": "590aee7e8de84970ec408a8b44fb9267ddd174dc92b082634adbd24cc477f3ec",
+    "results/original__shared_sampling_convergence.png": "43abfeb53bd2d80afefc2faec2dc4e453da9b5dd6983e4a19fdbb5d6685e8b5d",
+    "results/report.json": "74d4b9dee94c71308912e3207afb5da1212eb38b87a059b580a1ee88e69cdf4c",
+    "results/sampling_summary.csv": "cda6292e3415bde29b124f1aebc4067eb2e27e3d696158d2ea9e491d8fa950de"
+  }
+}

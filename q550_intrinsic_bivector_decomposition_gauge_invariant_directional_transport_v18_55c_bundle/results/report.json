@@ -1,0 +1,144 @@
+{
+  "version": "v18.55c",
+  "classification": "INTRINSIC_BIVECTOR_DECOMPOSITION_SHARED_EMBEDDING_GEOMETRY_DIAGNOSTIC_ONLY",
+  "authenticated_parents": true,
+  "algebraic_identity": "a=rate * wedge(q, f_phi): the Lambda2(q-perp) component vanishes algebraically",
+  "shared_embedding": "The canonical 5D Cartesian physical embedding is used to compare cross-time planes; no connection or local-gauge arbitrary identification",
+  "cases": [
+    {
+      "case": "original__shared",
+      "n_nodes": 65,
+      "xi_span": 7.996874999999999,
+      "max_identity_leakage": 2.6841167308403924e-16,
+      "max_baseline_source_closure": 7.687183445998411e-10,
+      "min_response_norm": 0.6141539864856461,
+      "endpoint_oriented_bivector_angle_deg": 18.465001488796776,
+      "endpoint_plane_principal_angles_deg": [
+        11.702883965189873,
+        14.38388314889338
+      ],
+      "max_adjacent_plane_principal_angle_deg": 5.66661220073866,
+      "integrated_plane_principal_angle_rad": 6.258966663812157,
+      "max_adjacent_oriented_angle_deg": 5.669368815156122
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 129,
+      "xi_span": 7.996874999999999,
+      "max_identity_leakage": 2.6841167308403924e-16,
+      "max_baseline_source_closure": 7.687183445998411e-10,
+      "min_response_norm": 0.6141539864856461,
+      "endpoint_oriented_bivector_angle_deg": 18.465001488796776,
+      "endpoint_plane_principal_angles_deg": [
+        11.702883965189873,
+        14.38388314889338
+      ],
+      "max_adjacent_plane_principal_angle_deg": 2.833580959520525,
+      "integrated_plane_principal_angle_rad": 6.25914306397453,
+      "max_adjacent_oriented_angle_deg": 2.834938256932342
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 257,
+      "xi_span": 7.996874999999999,
+      "max_identity_leakage": 2.6841167308403924e-16,
+      "max_baseline_source_closure": 7.687183445998411e-10,
+      "min_response_norm": 0.6141539864856461,
+      "endpoint_oriented_bivector_angle_deg": 18.465001488796776,
+      "endpoint_plane_principal_angles_deg": [
+        11.702883965189873,
+        14.38388314889338
+      ],
+      "max_adjacent_plane_principal_angle_deg": 1.4168234467628815,
+      "integrated_plane_principal_angle_rad": 6.259187129145208,
+      "max_adjacent_oriented_angle_deg": 1.4174947426586864
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "xi_span": 7.996874999999999,
+      "max_identity_leakage": 2.865039064293472e-16,
+      "max_baseline_source_closure": 7.687435423641277e-10,
+      "min_response_norm": 0.6141539864856461,
+      "endpoint_oriented_bivector_angle_deg": 18.465001488796776,
+      "endpoint_plane_principal_angles_deg": [
+        11.702883965189873,
+        14.38388314889338
+      ],
+      "max_adjacent_plane_principal_angle_deg": 0.7084154328325133,
+      "integrated_plane_principal_angle_rad": 6.259198143658191,
+      "max_adjacent_oriented_angle_deg": 0.7087491135801467
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 65,
+      "xi_span": 7.996874999999999,
+      "max_identity_leakage": 3.490417099863327e-16,
+      "max_baseline_source_closure": 7.780398217073961e-10,
+      "min_response_norm": 0.6140274250260257,
+      "endpoint_oriented_bivector_angle_deg": 18.465212204607095,
+      "endpoint_plane_principal_angles_deg": [
+        11.701527586912272,
+        14.385252937695094
+      ],
+      "max_adjacent_plane_principal_angle_deg": 5.66663832083184,
+      "integrated_plane_principal_angle_rad": 6.258995005793384,
+      "max_adjacent_oriented_angle_deg": 5.669415084075843
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 129,
+      "xi_span": 7.996874999999999,
+      "max_identity_leakage": 3.490417099863327e-16,
+      "max_baseline_source_closure": 7.780398217073961e-10,
+      "min_response_norm": 0.6140274250260257,
+      "endpoint_oriented_bivector_angle_deg": 18.465212204607095,
+      "endpoint_plane_principal_angles_deg": [
+        11.701527586912272,
+        14.385252937695094
+      ],
+      "max_adjacent_plane_principal_angle_deg": 2.833596860957844,
+      "integrated_plane_principal_angle_rad": 6.259171409719138,
+      "max_adjacent_oriented_angle_deg": 2.834958469768486
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 257,
+      "xi_span": 7.996874999999999,
+      "max_identity_leakage": 3.490417099863327e-16,
+      "max_baseline_source_closure": 7.780398217073961e-10,
+      "min_response_norm": 0.6140274250260257,
+      "endpoint_oriented_bivector_angle_deg": 18.465212204607095,
+      "endpoint_plane_principal_angles_deg": [
+        11.701527586912272,
+        14.385252937695094
+      ],
+      "max_adjacent_plane_principal_angle_deg": 1.4168321176301995,
+      "integrated_plane_principal_angle_rad": 6.259215475836116,
+      "max_adjacent_oriented_angle_deg": 1.4175041223110656
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "xi_span": 7.996874999999999,
+      "max_identity_leakage": 3.490417099863327e-16,
+      "max_baseline_source_closure": 7.780707194160093e-10,
+      "min_response_norm": 0.6140274250260257,
+      "endpoint_oriented_bivector_angle_deg": 18.465212204607095,
+      "endpoint_plane_principal_angles_deg": [
+        11.701527586912272,
+        14.385252937695094
+      ],
+      "max_adjacent_plane_principal_angle_deg": 0.7084199493218366,
+      "integrated_plane_principal_angle_rad": 6.259226490586847,
+      "max_adjacent_oriented_angle_deg": 0.7087536225060909
+    }
+  ],
+  "limitations": [
+    "The Lambda2(q-perp) leakage is forced to vanish by construction; not a physical discovery.",
+    "Cross-time plane angles are invariant under one common global SO(5), not independent local SO(4) rotations on the measured tensors.",
+    "Only the perpendicular forcing-response projection can be recovered from q wedge response; q-parallel component is algebraically invisible.",
+    "Unoriented principal angles lose bivector orientation; report oriented cosines separately.",
+    "No constitutive transport, material holonomy, memory, or autonomous phase law is identified."
+  ]
+}

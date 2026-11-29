@@ -1,0 +1,25 @@
+{
+  "version": "v18.55c",
+  "files": {
+    "PARENT_PROVENANCE.md": "427250a58df4ed116aaca078bec20ec6d69d5837ee46ecf872e3d620d6756791",
+    "README.md": "09696d16dfd4ce71b49098adb46df22f3fc83c22a90c28a8237e74615f8b44f8",
+    "SCIENTIFIC_DECISION_RULES.md": "7c2e8f3718a8013290083df8dec5018f4690887e899bbe636118e1b3c4df23a3",
+    "inputs/v18_54i_fix1_authenticated_server_sendback.zip": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+    "inputs/v18_54z_fix1_authenticated_server_sendback.zip": "6eb338b795b7876956c7a1533fe6712376aa4f0162cf5b2c60cc51436a8b5b6b",
+    "inputs/v18_55a_authenticated_server_sendback.zip": "b4c0b27324745536895b9dff29d0209727e05087f143a19fc200c6f048cda16d",
+    "inputs/v18_55b_authenticated_server_sendback.zip": "e5fe75fe22e57798d604dce619c67b9733b9b288f61bfe9fc7aea81b16d0b61f",
+    "inputs_config.json": "1458b9ccdcc229cf15ab7b6cee12b7089bd5823ac39e3206d9cee0adb7dac5bd",
+    "scripts/clock_curvature_i.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/clock_j.py": "7eeaa6e21e84ff30f0d1edc6f2f6602cccbf87677c927a47751c19c02cad7f94",
+    "scripts/geometry_i_verified.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/package_sendback.py": "a5ae1cb3aec4a231e86527b7a35fb19815f357b5427fdac994b065de345c7e54",
+    "scripts/parent_i.py": "7f83ddc4cd02d99b93b72b448c4fcc15d43da9d65c64c69e1d4829d43652e4ae",
+    "scripts/parent_m.py": "15a9046435eefbc8b02b8ef72115bf163ec22005f4178ecbe12c2e58d576d4b1",
+    "scripts/run_audit.py": "21fb3a1ed72b2b0c07b57331f74f15fb9387db828dbc3a3cf3fd4e6fb0fd42af",
+    "scripts/run_b_parent_check.py": "ee32ab6cd99e70256422b606d5204d31f112dd819ab361242e1ed5e0e417ab6b",
+    "scripts/run_on_server.sh": "9ef41e3c94e0bff903380087ebd739f190db96f9a2aa26b562803d4ab3efb528",
+    "scripts/trajectory_j.py": "86f7487b595f32a18b594fa649d8d88a57933894f8815cb7b519aab6450a3bb8",
+    "scripts/transport_a.py": "48151397387a307aafdcf8d0d4ea2fde9e06ee86eb80c30b1a06a3ca2c1df94a",
+    "scripts/verify_manifest.py": "d6e6d86f5137b078175f7058e248e7df5ac792e574f794e608ec30dbd5a1b69c"
+  }
+}
