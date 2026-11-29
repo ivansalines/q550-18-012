@@ -1,0 +1,18 @@
+{
+  "version": "v18.55b",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "23875e5c454f7687839b9093b67ec083dfe03c9eab72717ad4cc4c8c5cd02253",
+    "results/autonomous__autonomous_gauge_stress.png": "82bce709a5941f54d66df5ec3166fedf4499d3b538a18516e0de186f65947dc7",
+    "results/autonomous__autonomous_operator_path_dependence.png": "41aba897d23e9cbfc3b80a0e6f96933abed679921d0fdae2f094194a9a098b37",
+    "results/autonomous__autonomous_sampling_convergence.png": "3e5f4b085b05b7dceb9c454a93b200bd9d9026e3341fbe3ad5f15274167629c2",
+    "results/autonomous__autonomous_three_frames.png": "4aef80742fedcebaddc24125a104abf8f938764a18ea8b6a8c923ee557453f5f",
+    "results/frame_gauge_edge_comparison.csv": "f0a74181010ba896f3ce57e457f18488d0ef9087b3bc8f4ae0c337bb2aad5d0d",
+    "results/original__shared_gauge_stress.png": "e98dc3175558109d79e09a3d4d8cae8ccf8633024f178e30e5bc660535b34a16",
+    "results/original__shared_operator_path_dependence.png": "c905996d72be71170a4b9e2f82e0891b228ebe833506c074be154c7962ab7c54",
+    "results/original__shared_sampling_convergence.png": "1d6c8d2e235645307ab5ca83faa111e77ce9cdb273d954180b04f26b25d689df",
+    "results/original__shared_three_frames.png": "13d82fbb2bab40362fa1d872972425fb322cad0119d1d788c88088a38279a65a",
+    "results/report.json": "9bce84d118f2f023689282408f94201d00ad9f4d42593e3992b6ed7ec058a8f0",
+    "results/sampling_and_endpoint_summary.csv": "d122ddf40610b61af5f751d2ec98d67957839b36192076eaec849049fdff101f",
+    "results/stabilizer_gauge_response.csv": "f9409a5840be6c532079856e7ec1a0ce70ea1e53a25a237986db6ed9649a05e8"
+  }
+}
