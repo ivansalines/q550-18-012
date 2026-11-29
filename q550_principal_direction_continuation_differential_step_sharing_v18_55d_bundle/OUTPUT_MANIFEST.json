@@ -1,0 +1,19 @@
+{
+  "version": "v18.55d",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "a20dbf4bc6622b32c5b4138172c86490fd0b37d66fc433bc020d3e99f971668d",
+    "results/autonomous__autonomous_angle_ratio_and_gap.png": "f9e5773f0f7ab24fda365cf6d9e44840e5626e36fd2fe475d6183aaf72a6ba11",
+    "results/autonomous__autonomous_path_refinement.png": "bd232d9ed7a4d34df733d9bb31cf67a479dcf067b3fe98e651d175991908a650",
+    "results/autonomous__autonomous_principal_continuation_overlap.png": "2356c264cc8b43db6ee64d3926f1fb90c9d9aeacd8293a26eff72e09a3c511ea",
+    "results/autonomous__autonomous_principal_step_sharing.png": "d648bfc228eb3be79e6d52fac4e2d28d6d26e3850f2d9ec48e6ffd4ce44da80a",
+    "results/autonomous__autonomous_q_b_normal_components.png": "ade8e667b8b0eac80439518ab458989dfe1215ddcc2326b5febbb6de7f18a12d",
+    "results/direction_continuation_refinement.csv": "c09e6ae455b8878b092b8cf01db2ad9058a7b009eb08086794a59a8f6af0c584",
+    "results/original__shared_angle_ratio_and_gap.png": "41a9bc7ccb29a91fc606d34848e784ccb39ba224d1fee1c3053cd44a4a37fc73",
+    "results/original__shared_path_refinement.png": "2178e0993e9e5cb2468b80458ad7c93fc97d4b794d699ace4ea24b437d932fa7",
+    "results/original__shared_principal_continuation_overlap.png": "4bdc23dc24030c5307ddf429cfc50fd2096bf703cc5476356df530c523af7a35",
+    "results/original__shared_principal_step_sharing.png": "a180bd7e900503a3916ff658f7c23ed3ee95e9767ddc3dceae641ecdfbd828aa",
+    "results/original__shared_q_b_normal_components.png": "dc94d7f64d7f91510557226160d53ef485ede2e496b8144de612199044e0472e",
+    "results/principal_channels_edges.csv": "a2685a79c17eb37a1bee0e12fd4e9ea604ad56257ed69526db7985ab383e90a8",
+    "results/report.json": "12738a98c441bb2906b18ca7d09f9710d0cb7a37e74a67689add3d5ee9cc98dd"
+  }
+}

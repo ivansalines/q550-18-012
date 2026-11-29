@@ -1,0 +1,130 @@
+{
+  "version": "v18.55d",
+  "xi_start": 13.05,
+  "xi_end": 25.6,
+  "anchor_xi": 14.471,
+  "parent_i_filename": "v18_54i_fix1_authenticated_server_sendback.zip",
+  "parent_i_sha256": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+  "parent_s_filename": "v18_54s_authenticated_server_sendback.zip",
+  "parent_s_sha256": "9f634143b620466269970c533180894316c61994918817ccaed5b1129a5360a5",
+  "horizons": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "steps": [
+    0.1,
+    0.03,
+    0.01,
+    0.003,
+    0.001,
+    0.0003,
+    0.0001,
+    3e-05,
+    1e-05
+  ],
+  "cases": [
+    "original__shared",
+    "autonomous__autonomous"
+  ],
+  "parent_t_filename": "v18_54t_authenticated_server_sendback.zip",
+  "parent_t_sha256": "6316faf3d52bb951124d86775f9d9316009f0d041148669c073ebc0021cde543",
+  "phase_past_step": 0.0001,
+  "plot_horizon": 8.0,
+  "parent_u_filename": "v18_54u_authenticated_server_sendback.zip",
+  "parent_u_sha256": "3a224c7e3cf3c28accd141725245b32d2607989d67fb24cfe668914faf9c3f11",
+  "parent_v_filename": "v18_54v_authenticated_server_sendback.zip",
+  "parent_v_sha256": "7234ec20abfc8bb3bd90c3dda3c900af34f3c39fdfee70c5de3d8486fe52d62f",
+  "anchors": [
+    14.471,
+    16.0,
+    18.0,
+    21.0,
+    24.0
+  ],
+  "scan_nodes": 201,
+  "phase_probe_span": 8.0,
+  "phase_probe_anchor": 14.471,
+  "origin": "v18.54x authenticated pre-spline node reconstruction; source-level explicit-phase causal control",
+  "phase_probe_nodes": 1601,
+  "raw_node_decimation": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "omega_perturbation": [
+    -1e-07,
+    -1e-08,
+    0,
+    1e-08,
+    1e-07
+  ],
+  "parent_x_filename": "v18_54x_authenticated_server_sendback.zip",
+  "parent_x_sha256": "e23095d0e81d59f4b4efd7da1f17b7a7b0e489c223ac8fbc1e64662efeb6aaae",
+  "sample_nodes": 257,
+  "phase_perturbations": [
+    -0.1,
+    -0.01,
+    -0.001,
+    -0.0001,
+    0,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "phase_source_probe_begin": 14.471,
+  "phase_source_probe_end": 22.471,
+  "parent_y_filename": "v18_54y_authenticated_server_sendback.zip",
+  "parent_y_sha256": "9fdea94c25b9adea4ae12573877a36c80620748ef3214d6965043a48219c9a7e",
+  "finite_diff_hs": [
+    0.01,
+    0.001,
+    0.0001,
+    1e-05
+  ],
+  "baseline_closure_warn": 1e-06,
+  "phase_derivative_tolerance": 1e-05,
+  "parent_z_filename": "v18_54z_fix1_authenticated_server_sendback.zip",
+  "parent_z_sha256": "6eb338b795b7876956c7a1533fe6712376aa4f0162cf5b2c60cc51436a8b5b6b",
+  "min_sensitivity_relative": 1e-08,
+  "reference_angle_warn_deg": 10.0,
+  "direction_step_relative_warn": 0.4,
+  "phase_probe_start": 14.471,
+  "phase_probe_stop": 22.471,
+  "parent_a_filename": "v18_55a_authenticated_server_sendback.zip",
+  "parent_a_sha256": "b4c0b27324745536895b9dff29d0209727e05087f143a19fc200c6f048cda16d",
+  "sampling_grids": [
+    65,
+    129,
+    257,
+    513
+  ],
+  "primary_nodes": 257,
+  "gauge_twists": [
+    -0.25,
+    0.0,
+    0.25
+  ],
+  "plane_degeneracy_tol": 1e-09,
+  "identity_leakage_tolerance": 2e-10,
+  "global_rotation_covariance_tol": 1e-10,
+  "parent_b_sha256": "e5fe75fe22e57798d604dce619c67b9733b9b288f61bfe9fc7aea81b16d0b61f",
+  "parent_b_filename": "v18_55b_authenticated_server_sendback.zip",
+  "parent_c_filename": "v18_55c_authenticated_server_sendback.zip",
+  "parent_c_sha256": "c13e195b17e61cc53c272bc96044e92449b539d2aafba4d936853fead15d2556",
+  "d_sampling_grids": [
+    65,
+    129,
+    257,
+    513
+  ],
+  "d_primary_nodes": 257,
+  "d_gap_warning": 1e-07,
+  "d_low_overlap_warning": 0.8
+}

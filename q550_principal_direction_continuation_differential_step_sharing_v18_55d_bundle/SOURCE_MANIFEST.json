@@ -1,0 +1,27 @@
+{
+  "version": "v18.55d",
+  "files": {
+    "PARENT_PROVENANCE.md": "0a8cf2447bfdfd699f089341715f7372a3c6d27006e308542e4a103a3feff31b",
+    "README.md": "f200618feb63c1d13a8daf5912a9c4fe54cde4374f0452a43d0a57165a8fbf06",
+    "SCIENTIFIC_DECISION_RULES.md": "d261cc139e78004caa53ae89476c1031382c7e7806694b6288f482958b3694d3",
+    "inputs/v18_54i_fix1_authenticated_server_sendback.zip": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+    "inputs/v18_54z_fix1_authenticated_server_sendback.zip": "6eb338b795b7876956c7a1533fe6712376aa4f0162cf5b2c60cc51436a8b5b6b",
+    "inputs/v18_55a_authenticated_server_sendback.zip": "b4c0b27324745536895b9dff29d0209727e05087f143a19fc200c6f048cda16d",
+    "inputs/v18_55b_authenticated_server_sendback.zip": "e5fe75fe22e57798d604dce619c67b9733b9b288f61bfe9fc7aea81b16d0b61f",
+    "inputs/v18_55c_authenticated_server_sendback.zip": "c13e195b17e61cc53c272bc96044e92449b539d2aafba4d936853fead15d2556",
+    "inputs_config.json": "ce8dc61118574982fc637d939f78c3a2037b71b8024ecc7199397e893712e1a0",
+    "scripts/audit_c.py": "21fb3a1ed72b2b0c07b57331f74f15fb9387db828dbc3a3cf3fd4e6fb0fd42af",
+    "scripts/clock_curvature_i.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/clock_j.py": "7eeaa6e21e84ff30f0d1edc6f2f6602cccbf87677c927a47751c19c02cad7f94",
+    "scripts/geometry_i_verified.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/package_sendback.py": "b90b0d87990fd5a604992348f91a62a07e2eb6b5df73f34332cfacda9d1b0a70",
+    "scripts/parent_i.py": "7f83ddc4cd02d99b93b72b448c4fcc15d43da9d65c64c69e1d4829d43652e4ae",
+    "scripts/parent_m.py": "15a9046435eefbc8b02b8ef72115bf163ec22005f4178ecbe12c2e58d576d4b1",
+    "scripts/run_audit.py": "141fb6d5e61130185540477a854c91ff8009f849e6ee20eba3a815bb9082cd5d",
+    "scripts/run_b_parent_check.py": "ee32ab6cd99e70256422b606d5204d31f112dd819ab361242e1ed5e0e417ab6b",
+    "scripts/run_on_server.sh": "9ef41e3c94e0bff903380087ebd739f190db96f9a2aa26b562803d4ab3efb528",
+    "scripts/trajectory_j.py": "86f7487b595f32a18b594fa649d8d88a57933894f8815cb7b519aab6450a3bb8",
+    "scripts/transport_a.py": "48151397387a307aafdcf8d0d4ea2fde9e06ee86eb80c30b1a06a3ca2c1df94a",
+    "scripts/verify_manifest.py": "30c50bb4f66495cd7cc2b0f729cd36efc91a7c4ea3ca1ffacd5363b6be08bb8c"
+  }
+}
