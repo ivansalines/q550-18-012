@@ -1,0 +1,24 @@
+{
+  "version": "v18.54y",
+  "files": {
+    "PARENT_PROVENANCE.md": "b71d10385a6fa981f164dbd0115561fe0125b65ec855619631a7fdfd8df76716",
+    "README.md": "410d288262f067dca5959452cfefb22a9d2a1ae1c042471d3f3c856c686f853e",
+    "SCIENTIFIC_DECISION_RULES.md": "12937cef8358a133265313300b35f497319c72c2310ab0e028cca0b65f434eca",
+    "inputs/v18_54i_fix1_authenticated_server_sendback.zip": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+    "inputs/v18_54t_authenticated_server_sendback.zip": "6316faf3d52bb951124d86775f9d9316009f0d041148669c073ebc0021cde543",
+    "inputs/v18_54u_authenticated_server_sendback.zip": "3a224c7e3cf3c28accd141725245b32d2607989d67fb24cfe668914faf9c3f11",
+    "inputs/v18_54v_authenticated_server_sendback.zip": "7234ec20abfc8bb3bd90c3dda3c900af34f3c39fdfee70c5de3d8486fe52d62f",
+    "inputs/v18_54x_authenticated_server_sendback.zip": "e23095d0e81d59f4b4efd7da1f17b7a7b0e489c223ac8fbc1e64662efeb6aaae",
+    "inputs_config.json": "955a1f9a8eee12d6f8ecaf51dacb361e91add45b8a35ab3c95457b962e74f554",
+    "scripts/clock_curvature_i.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/clock_j.py": "7eeaa6e21e84ff30f0d1edc6f2f6602cccbf87677c927a47751c19c02cad7f94",
+    "scripts/geometry_i_verified.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/package_sendback.py": "591094d51d5d7080990f91df18f81829dac789f315e1c0aa31070e770f6225f2",
+    "scripts/parent_i.py": "7f83ddc4cd02d99b93b72b448c4fcc15d43da9d65c64c69e1d4829d43652e4ae",
+    "scripts/parent_m.py": "15a9046435eefbc8b02b8ef72115bf163ec22005f4178ecbe12c2e58d576d4b1",
+    "scripts/run_audit.py": "31b6842f4c687eaceb7a5bd8b6548b3d3d009344f75bab4b69f213881f62c378",
+    "scripts/run_on_server.sh": "b5959adde54792d14fd6d1e110b2a77c36e96bee84b9a1ec25946eae846134f8",
+    "scripts/trajectory_j.py": "86f7487b595f32a18b594fa649d8d88a57933894f8815cb7b519aab6450a3bb8",
+    "scripts/verify_manifest.py": "09509292d76dccfbb41231c9c958e82f2c81dbfe92d44c1309ce45a76e0bc925"
+  }
+}

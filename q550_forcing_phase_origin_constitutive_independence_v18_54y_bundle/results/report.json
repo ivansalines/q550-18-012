@@ -1,0 +1,61 @@
+{
+  "version": "v18.54y",
+  "classification": "EXPLICIT_EXTERNAL_PHASE_FORCING_AND_CONSTITUTIVE_NONINDEPENDENCE_DIAGNOSTIC",
+  "parent_x_authenticated": true,
+  "parent_i_authenticated": true,
+  "source_identity": {
+    "material_rhs_source_sha256": "f7838327c87efb4537e96a881e205e570e3b4a2b6d615ed697eef97db2ab02ce",
+    "force_components_source_sha256": "174bfb8253b0e6bfecbb4bee55e7b6c471138cd141282bcfdb33f8ce664ec1c1",
+    "material_rhs_module": "/tmp/Q550_v1854a_z_d40m2217/reference/torque_math_v18_53f_authenticated.py",
+    "phase_reconstruction_source_sha256": "fdc0bbb9185536cef8ef9e9a23f72ebefc90f1ae561bb8e837bed694c8a40b66"
+  },
+  "summaries": [
+    {
+      "case": "original__shared",
+      "trace_nodes": 8961,
+      "samples": 65,
+      "omega": 0.8443579166352809,
+      "kappa": 0.1666331385421536,
+      "global_affine_slope": -0.8443579153911878,
+      "phase_affine_max": 4.1091929858794174e-10,
+      "maximum_original_source_residual": 1.3817812837076597,
+      "maximum_forcing_phase_counterfactual_residual": 1.3878773961467572,
+      "minimum_phase_sensitivity_norm": 1.9273432372872141,
+      "median_phase_sensitivity_norm": 2.039116346099967
+    },
+    {
+      "case": "autonomous__autonomous",
+      "trace_nodes": 8961,
+      "samples": 65,
+      "omega": 0.8443579166503944,
+      "kappa": 0.16659961041764054,
+      "global_affine_slope": -0.8443579153912913,
+      "phase_affine_max": 4.1594372390818535e-10,
+      "maximum_original_source_residual": 1.3820648192635487,
+      "maximum_forcing_phase_counterfactual_residual": 1.388019091659392,
+      "minimum_phase_sensitivity_norm": 1.927008775609557,
+      "median_phase_sensitivity_norm": 2.0386320288261346
+    }
+  ],
+  "provenance": [
+    {
+      "case": "original__shared",
+      "phase_spline_kind": "CubicSpline",
+      "phase_is_explicit_material_rhs_arg": true,
+      "phase_coupling_is_external_in_historical_source": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "phase_spline_kind": "CubicSpline",
+      "phase_is_explicit_material_rhs_arg": true,
+      "phase_coupling_is_external_in_historical_source": true
+    }
+  ],
+  "scientific_cautions": [
+    "The historical torque model takes phase as an explicit external argument, not as a dynamically integrated variable.",
+    "The authenticated source array is historically phase-driven and cannot independently certify a phase law.",
+    "Freezing a state and perturbing phase measures sensitivity of the prescribed forcing, not endogenous phase generation.",
+    "An affine reconstruction of past forcing-inverted phase is descriptive and inherits the external phase protocol.",
+    "No independent constitutive phase ODE has been identified or certified."
+  ]
+}

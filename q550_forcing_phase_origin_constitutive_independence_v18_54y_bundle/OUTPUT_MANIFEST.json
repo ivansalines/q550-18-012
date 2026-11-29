@@ -1,0 +1,13 @@
+{
+  "version": "v18.54y",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "1862b1df1ad0d1a218e1c3b2e1d3f83ffda7992ac0985d3d1bbd251f24a68853",
+    "results/autonomous__autonomous_nodal_phase_affinity.png": "84994b665750f34bbeb9d9167043a252a43230d723c0ddba269be3ed2cab3458",
+    "results/autonomous__autonomous_phase_counterfactual.png": "c7bf7cddd91359fad11bccfa86b09174a7887f04979de3c195952ca19603bed8",
+    "results/case_summary.csv": "616e86217aef4a932ee3d7d912c858b8d3780a9ae389d5dc95c6eb013b91e327",
+    "results/frozen_state_source_phase_perturbations.csv": "35ae2c16ddddfa6124551bd1dbb2f1ad4289ffdd34f54fb633b4f4f9dd47f0cf",
+    "results/original__shared_nodal_phase_affinity.png": "72a9fb39cf2c2787c54f7326eb843f59a6adecc11e29fd3f03d4f82c1213c89a",
+    "results/original__shared_phase_counterfactual.png": "83531b178fe9f16cf4d48528f8aeb482bfae63b3d9aeafdc168e2c3c50e25517",
+    "results/report.json": "4b0f259a11d2e0cfe83721c98c7c7c2ff18d36d3805a745cb3855c1b9c247057"
+  }
+}
