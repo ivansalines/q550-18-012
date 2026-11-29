@@ -1,0 +1,21 @@
+{
+  "version": "v18.55f",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "a57007eafe89ba0ba9f1956c5010640dc387e6f08371a29e60606bd2e168fd7c",
+    "results/autonomous__autonomous_envelope_grid_collapse.png": "f6f39c6846431bd4c22b03826425b624813bcf402915dacf7b2769cc379c9e73",
+    "results/autonomous__autonomous_event_phase_staircase.png": "5d45a134196200cfde8096574f2ccfa25f390b5fbfa8c61b94f8907d8e14d7a2",
+    "results/autonomous__autonomous_event_small_channel_alignment.png": "939b9d984c21b3d159bbc173f267bd0078fb05c96656d1c6937b099d7741c5fc",
+    "results/autonomous__autonomous_harmonic_descriptor.png": "da43b10908f7fafb18c7bc0d1aefd763211e550001ce68ae3343ba74ad5c79a8",
+    "results/autonomous__autonomous_period_scan.png": "bb9408ad60c0f4eadf784c012555cbab23cf17ffda55358e851246e3b647ffeb",
+    "results/cross_grid_event_matching.csv": "18e38e12a3a788100ef08fab4dd68cfb7d5c4b4917f9fef68c7591e66aeffcc0",
+    "results/event_small_channel_lags.csv": "169345d037091c46684c3e2700c6390735a04bf93a77072baf5863493e0fd586",
+    "results/grid_spacing_summary.csv": "7639bf3eee411386e34b78e77134091c3f2873454e3f6b2f2dcbac4a98ad100e",
+    "results/holdout_harmonic_vs_trend.csv": "222b8d00f0ee00c84939864e43d6b8c90757b1bbbd43ae60ee031e1af27dbdc8",
+    "results/original__shared_envelope_grid_collapse.png": "940c3dfbc51257c4a480662cedf7cbd130c25459b944ecb58015961085cc3c8e",
+    "results/original__shared_event_phase_staircase.png": "5d45a134196200cfde8096574f2ccfa25f390b5fbfa8c61b94f8907d8e14d7a2",
+    "results/original__shared_event_small_channel_alignment.png": "436f3754014c47234778e5addd1b2e94142485322097495454ecf5904a58e0ef",
+    "results/original__shared_harmonic_descriptor.png": "76f9de3580d2482f3ed3cd55a36da130ab542541f0291c2335bc06a2807c68b4",
+    "results/original__shared_period_scan.png": "17995c8fc353bd959794fba71d660a07cf7daf4106516f163aab14e82a967251",
+    "results/report.json": "cd39a8a6531d3738d4a141e73b5cd482f48438511e64835fff816a308aab21f8"
+  }
+}

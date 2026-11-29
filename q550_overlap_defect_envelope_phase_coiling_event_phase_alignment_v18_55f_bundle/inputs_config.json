@@ -1,0 +1,25 @@
+{
+  "version": "v18.55f",
+  "parent": "v18.55e_fix1",
+  "cases": [
+    "original__shared",
+    "autonomous__autonomous"
+  ],
+  "sampling": [
+    129,
+    257,
+    513
+  ],
+  "base_xi": 14.471,
+  "horizon": 8.0,
+  "event_matching_tolerance": 0.125,
+  "phase_diagnostic": {
+    "period_range": [
+      1.15,
+      3.3
+    ],
+    "period_grid_points": 240,
+    "harmonic_fit_heldout_folds": 5
+  },
+  "inference": "descriptive_only; no constitutive/material oscillator"
+}

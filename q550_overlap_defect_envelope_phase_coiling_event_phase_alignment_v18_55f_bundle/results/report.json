@@ -1,0 +1,255 @@
+{
+  "version": "v18.55f",
+  "classification": "OVERLAP_ENVELOPE_EVENT_PHASE_ALIGNMENT_NUMERICAL_DIAGNOSTIC_ONLY",
+  "authenticated_parent": true,
+  "cases": [
+    {
+      "case": "original__shared",
+      "grid_rows": [
+        {
+          "case": "original__shared",
+          "n_nodes": 129,
+          "peaks": 4,
+          "peak_positions": "16.593750;18.406250;19.906250;21.531250",
+          "median_interpeak": 1.625,
+          "interval_cv": 0.0780305569996073,
+          "mean_defect": 0.0016690420614327362,
+          "max_defect": 0.0042490856268102
+        },
+        {
+          "case": "original__shared",
+          "n_nodes": 257,
+          "peaks": 5,
+          "peak_positions": "14.812500;16.625000;18.406250;19.906250;21.562500",
+          "median_interpeak": 1.71875,
+          "interval_cv": 0.07290748031492418,
+          "mean_defect": 0.001668862439973736,
+          "max_defect": 0.0042814885289317
+        },
+        {
+          "case": "original__shared",
+          "n_nodes": 513,
+          "peaks": 5,
+          "peak_positions": "14.812500;16.625000;18.406250;19.921875;21.562500",
+          "median_interpeak": 1.7109375,
+          "interval_cv": 0.07021180966714399,
+          "mean_defect": 0.0016686193349154334,
+          "max_defect": 0.0042840745932153
+        }
+      ],
+      "common_profile_rms_129_to_513": 1.156351447031815e-05,
+      "common_profile_rms_257_to_513": 1.7491396043781504e-06,
+      "three_grid_stable_peaks": 4,
+      "event_rows": [
+        {
+          "case": "original__shared",
+          "event_xi": 14.8125,
+          "nearest_129_distance": 1.78125,
+          "nearest_257_distance": 0.0,
+          "stable_three_grids": false
+        },
+        {
+          "case": "original__shared",
+          "event_xi": 16.625,
+          "nearest_129_distance": 0.03125,
+          "nearest_257_distance": 0.0,
+          "stable_three_grids": true
+        },
+        {
+          "case": "original__shared",
+          "event_xi": 18.40625,
+          "nearest_129_distance": 0.0,
+          "nearest_257_distance": 0.0,
+          "stable_three_grids": true
+        },
+        {
+          "case": "original__shared",
+          "event_xi": 19.921875,
+          "nearest_129_distance": 0.015625,
+          "nearest_257_distance": 0.015625,
+          "stable_three_grids": true
+        },
+        {
+          "case": "original__shared",
+          "event_xi": 21.5625,
+          "nearest_129_distance": 0.03125,
+          "nearest_257_distance": 0.0,
+          "stable_three_grids": true
+        }
+      ],
+      "phase_event_lags": [
+        {
+          "case": "original__shared",
+          "event_xi": 14.8125,
+          "nearest_small_channel_min_xi": 16.15625,
+          "signed_lag_peak_minus_min": -1.34375,
+          "normalized_cycle_phase_at_fitted_period": 0.0
+        },
+        {
+          "case": "original__shared",
+          "event_xi": 16.625,
+          "nearest_small_channel_min_xi": 16.15625,
+          "signed_lag_peak_minus_min": 0.46875,
+          "normalized_cycle_phase_at_fitted_period": 0.07838561115260156
+        },
+        {
+          "case": "original__shared",
+          "event_xi": 18.40625,
+          "nearest_small_channel_min_xi": 19.5,
+          "signed_lag_peak_minus_min": -1.09375,
+          "normalized_cycle_phase_at_fitted_period": 0.13817836694050323
+        },
+        {
+          "case": "original__shared",
+          "event_xi": 19.921875,
+          "nearest_small_channel_min_xi": 19.5,
+          "signed_lag_peak_minus_min": 0.421875,
+          "normalized_cycle_phase_at_fitted_period": 0.039931852128454626
+        },
+        {
+          "case": "original__shared",
+          "event_xi": 21.5625,
+          "nearest_small_channel_min_xi": 19.5,
+          "signed_lag_peak_minus_min": 2.0625,
+          "normalized_cycle_phase_at_fitted_period": 0.01605675877520607
+        }
+      ],
+      "mean_peak_interval_513": 1.6875,
+      "std_peak_interval_513": 0.11848242881330548,
+      "descriptive_period_fit": 1.6807531380753136,
+      "fit_amplitude": 0.0011627540039321307,
+      "fit_mse": 2.5512916539937415e-07,
+      "trend_mse": 9.238950378962027e-07,
+      "heldout_harmonic_mse": 5.751233302717638e-07,
+      "heldout_trend_mse": 1.038735044037733e-06,
+      "warning": "Hilbert/phase fits require extra assumptions and are NOT constitutive phase laws"
+    },
+    {
+      "case": "autonomous__autonomous",
+      "grid_rows": [
+        {
+          "case": "autonomous__autonomous",
+          "n_nodes": 129,
+          "peaks": 4,
+          "peak_positions": "16.593750;18.406250;19.906250;21.531250",
+          "median_interpeak": 1.625,
+          "interval_cv": 0.0780305569996073,
+          "mean_defect": 0.0016690859250451768,
+          "max_defect": 0.0042529932697448
+        },
+        {
+          "case": "autonomous__autonomous",
+          "n_nodes": 257,
+          "peaks": 5,
+          "peak_positions": "14.812500;16.625000;18.406250;19.906250;21.562500",
+          "median_interpeak": 1.71875,
+          "interval_cv": 0.07290748031492418,
+          "mean_defect": 0.0016689129313536438,
+          "max_defect": 0.0042845895827667
+        },
+        {
+          "case": "autonomous__autonomous",
+          "n_nodes": 513,
+          "peaks": 5,
+          "peak_positions": "14.812500;16.625000;18.406250;19.921875;21.562500",
+          "median_interpeak": 1.7109375,
+          "interval_cv": 0.07021180966714399,
+          "mean_defect": 0.0016686724988880465,
+          "max_defect": 0.0042871804107562
+        }
+      ],
+      "common_profile_rms_129_to_513": 1.1582081728550953e-05,
+      "common_profile_rms_257_to_513": 1.751992694002593e-06,
+      "three_grid_stable_peaks": 4,
+      "event_rows": [
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 14.8125,
+          "nearest_129_distance": 1.78125,
+          "nearest_257_distance": 0.0,
+          "stable_three_grids": false
+        },
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 16.625,
+          "nearest_129_distance": 0.03125,
+          "nearest_257_distance": 0.0,
+          "stable_three_grids": true
+        },
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 18.40625,
+          "nearest_129_distance": 0.0,
+          "nearest_257_distance": 0.0,
+          "stable_three_grids": true
+        },
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 19.921875,
+          "nearest_129_distance": 0.015625,
+          "nearest_257_distance": 0.015625,
+          "stable_three_grids": true
+        },
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 21.5625,
+          "nearest_129_distance": 0.03125,
+          "nearest_257_distance": 0.0,
+          "stable_three_grids": true
+        }
+      ],
+      "phase_event_lags": [
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 14.8125,
+          "nearest_small_channel_min_xi": 16.15625,
+          "signed_lag_peak_minus_min": -1.34375,
+          "normalized_cycle_phase_at_fitted_period": 0.0
+        },
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 16.625,
+          "nearest_small_channel_min_xi": 16.15625,
+          "signed_lag_peak_minus_min": 0.46875,
+          "normalized_cycle_phase_at_fitted_period": 0.07838561115260156
+        },
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 18.40625,
+          "nearest_small_channel_min_xi": 19.5,
+          "signed_lag_peak_minus_min": -1.09375,
+          "normalized_cycle_phase_at_fitted_period": 0.13817836694050323
+        },
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 19.921875,
+          "nearest_small_channel_min_xi": 19.5,
+          "signed_lag_peak_minus_min": 0.421875,
+          "normalized_cycle_phase_at_fitted_period": 0.039931852128454626
+        },
+        {
+          "case": "autonomous__autonomous",
+          "event_xi": 21.5625,
+          "nearest_small_channel_min_xi": 19.5,
+          "signed_lag_peak_minus_min": 2.0625,
+          "normalized_cycle_phase_at_fitted_period": 0.01605675877520607
+        }
+      ],
+      "mean_peak_interval_513": 1.6875,
+      "std_peak_interval_513": 0.11848242881330548,
+      "descriptive_period_fit": 1.6807531380753136,
+      "fit_amplitude": 0.0011641654387700693,
+      "fit_mse": 2.555185075456658e-07,
+      "trend_mse": 9.259876968260339e-07,
+      "heldout_harmonic_mse": 5.758629206311685e-07,
+      "heldout_trend_mse": 1.041098972523724e-06,
+      "warning": "Hilbert/phase fits require extra assumptions and are NOT constitutive phase laws"
+    }
+  ],
+  "limitations": [
+    "Event phase and fitted harmonic phase are descriptive, not the dynamical phase in the material RHS.",
+    "Only four peaks identified across all three resolutions; edge and resolution ambiguity persists.",
+    "No claim of periodicity, phase coiling in physical space, resonance, material memory, or causality.",
+    "The 513-node high-resolution grid remains a discretized diagnostic."
+  ]
+}

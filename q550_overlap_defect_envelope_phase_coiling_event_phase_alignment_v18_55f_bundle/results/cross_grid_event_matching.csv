@@ -1,0 +1,11 @@
+case,event_xi,nearest_129_distance,nearest_257_distance,stable_three_grids
+original__shared,14.8125,1.78125,0.0,False
+original__shared,16.625,0.03125,0.0,True
+original__shared,18.40625,0.0,0.0,True
+original__shared,19.921875,0.015625,0.015625,True
+original__shared,21.5625,0.03125,0.0,True
+autonomous__autonomous,14.8125,1.78125,0.0,False
+autonomous__autonomous,16.625,0.03125,0.0,True
+autonomous__autonomous,18.40625,0.0,0.0,True
+autonomous__autonomous,19.921875,0.015625,0.015625,True
+autonomous__autonomous,21.5625,0.03125,0.0,True

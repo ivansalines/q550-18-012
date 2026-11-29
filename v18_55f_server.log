@@ -1,0 +1,9 @@
+V1855F_SOURCE_MANIFEST_PASS 25
+V1855F_AUTHENTIC_V1855E_FIX1_PARENT_PASS 17
+V1855F_SYNTHETIC_EVENT_PHASE_PASS
+V1855F_CASE original__shared stable_events 4 period_fit 1.6807531380753136
+V1855F_CASE autonomous__autonomous stable_events 4 period_fit 1.6807531380753136
+V1855F_AUDIT_COMPLETE
+V1855F_SENDBACK /root/elab1/hysteresis/q550_overlap_defect_envelope_phase_coiling_event_phase_alignment_v18_55f_bundle_server_sendback.zip
+V1855F_SOURCE_MANIFEST_PASS 25
+V1855F_OUTPUT_MANIFEST_PASS 16

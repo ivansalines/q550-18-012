@@ -1,0 +1,11 @@
+case,event_xi,nearest_small_channel_min_xi,signed_lag_peak_minus_min,normalized_cycle_phase_at_fitted_period
+original__shared,14.8125,16.15625,-1.34375,0.0
+original__shared,16.625,16.15625,0.46875,0.07838561115260156
+original__shared,18.40625,19.5,-1.09375,0.13817836694050323
+original__shared,19.921875,19.5,0.421875,0.039931852128454626
+original__shared,21.5625,19.5,2.0625,0.01605675877520607
+autonomous__autonomous,14.8125,16.15625,-1.34375,0.0
+autonomous__autonomous,16.625,16.15625,0.46875,0.07838561115260156
+autonomous__autonomous,18.40625,19.5,-1.09375,0.13817836694050323
+autonomous__autonomous,19.921875,19.5,0.421875,0.039931852128454626
+autonomous__autonomous,21.5625,19.5,2.0625,0.01605675877520607
