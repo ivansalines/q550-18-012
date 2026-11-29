@@ -1,0 +1,53 @@
+{
+  "version": "v18.55a",
+  "classification": "LAB_FIXED_AND_Q_MINIMAL_ROTATION_ORIENTED_SOURCE_TRANSPORT_DIAGNOSTIC_ONLY",
+  "source_definition": "authenticated g10 = rate sqrt(2) wedge(q,f); a = partial_external_phase g10 at frozen authenticated states",
+  "geometry": "fixed canonical 10D bivector basis; q-conditioned minimum 5D rotation induces a 10D bivector rotation; not a derived mass-metric connection",
+  "cases": [
+    {
+      "case": "original__shared",
+      "n_nodes": 257,
+      "n_valid_edges": 256,
+      "min_sensitivity": 0.6141539864856461,
+      "max_sensitivity": 0.623305306744576,
+      "max_source_reconciliation": 7.687183445998411e-10,
+      "max_phase_derivative_fd_error": 1.6651648151346945e-09,
+      "max_lab_direction_step_deg": 1.4174947426586864,
+      "max_q_aligned_direction_step_deg": 0.07294081537100487,
+      "max_q_aligned_transport_rate": 0.041076289307528754,
+      "endpoint_lab_angle_deg": 18.465001488796776,
+      "endpoint_stepwise_q_transport_angle_deg": 12.320621403686898,
+      "endpoint_direct_q_transport_angle_deg": 11.702998545837154,
+      "q_frame_path_holonomy_fro": 2.209212660771957,
+      "transport_is_constitutive": false
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 257,
+      "n_valid_edges": 256,
+      "min_sensitivity": 0.6140274250260257,
+      "max_sensitivity": 0.6231788158407282,
+      "max_source_reconciliation": 7.780398217073961e-10,
+      "max_phase_derivative_fd_error": 1.6652938131837782e-09,
+      "max_lab_direction_step_deg": 1.4175041223110656,
+      "max_q_aligned_direction_step_deg": 0.07294148047635123,
+      "max_q_aligned_transport_rate": 0.04107820169499167,
+      "endpoint_lab_angle_deg": 18.465212204607095,
+      "endpoint_stepwise_q_transport_angle_deg": 12.319224877157414,
+      "endpoint_direct_q_transport_angle_deg": 11.701642802824734,
+      "q_frame_path_holonomy_fro": 2.2092069263464427,
+      "transport_is_constitutive": false
+    }
+  ],
+  "authenticated_v1854z_parent": true,
+  "authenticated_v1854i_parent": true,
+  "no_ivps": true,
+  "no_phase_refit": true,
+  "limits": [
+    "Endpoint q-minimal rotation differs from stepwise composition; the difference is gauge/path dependence, not a material holonomy certificate.",
+    "Comparing canonical bivector components uses the chosen 5D physical Cartesian embedding, not intrinsic constitutive parallel transport.",
+    "The derivative is a frozen-state response to a prescribed external phase, not a generated autonomous phase law.",
+    "Time derivatives and directional variation along an orbit do not by themselves prove memory or a causal material transport law.",
+    "Near-zero phase sensitivity makes normalized direction ill-conditioned; such edges are excluded and counted."
+  ]
+}

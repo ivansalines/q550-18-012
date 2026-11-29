@@ -1,0 +1,21 @@
+{
+  "version": "v18.55a",
+  "files": {
+    "PARENT_PROVENANCE.md": "f16544207028ef1aeca1b5616e7b4969ce8467c3dddb281b8a35aaa854e1e0bc",
+    "README.md": "6a2db7b603a9a41119ccd37bfc122a933f0daf4f7cb9d64979ad4ab03893ad40",
+    "SCIENTIFIC_DECISION_RULES.md": "342da7415b401a102d64aab870a77d67eae4e2714bec485025f599213967ebb4",
+    "inputs/v18_54i_fix1_authenticated_server_sendback.zip": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+    "inputs/v18_54z_fix1_authenticated_server_sendback.zip": "6eb338b795b7876956c7a1533fe6712376aa4f0162cf5b2c60cc51436a8b5b6b",
+    "inputs_config.json": "358861562c18fb5ac5d0fcbf341e86eadc8d103b5de3857031d497514552e6c7",
+    "scripts/clock_curvature_i.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/clock_j.py": "7eeaa6e21e84ff30f0d1edc6f2f6602cccbf87677c927a47751c19c02cad7f94",
+    "scripts/geometry_i_verified.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/package_sendback.py": "2a68c337e06e3bd394fb62d0ddfad490034ba31403a7946adf8996efd97e3dcd",
+    "scripts/parent_i.py": "7f83ddc4cd02d99b93b72b448c4fcc15d43da9d65c64c69e1d4829d43652e4ae",
+    "scripts/parent_m.py": "15a9046435eefbc8b02b8ef72115bf163ec22005f4178ecbe12c2e58d576d4b1",
+    "scripts/run_audit.py": "48151397387a307aafdcf8d0d4ea2fde9e06ee86eb80c30b1a06a3ca2c1df94a",
+    "scripts/run_on_server.sh": "b5959adde54792d14fd6d1e110b2a77c36e96bee84b9a1ec25946eae846134f8",
+    "scripts/trajectory_j.py": "86f7487b595f32a18b594fa649d8d88a57933894f8815cb7b519aab6450a3bb8",
+    "scripts/verify_manifest.py": "487eef0460d3a18fa6011dd022bf231fbd16789461e6cdc301d72863122d7d31"
+  }
+}

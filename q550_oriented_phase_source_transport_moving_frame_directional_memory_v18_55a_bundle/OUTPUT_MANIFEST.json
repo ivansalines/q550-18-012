@@ -1,0 +1,18 @@
+{
+  "version": "v18.55a",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "5207d1f42b3ae87087791f2ed00230054336ce564cc77a8dea1620a53fc3dfca",
+    "results/autonomous__autonomous_directional_transport.png": "aa27d9e135e3d61523b55a5fdb0b20a2decee6390b0030648102c88cd7a1da3e",
+    "results/autonomous__autonomous_oriented_source_components.png": "7474309034f3a8b453b0d92aadc3980793667a22903e547d6305ddf62b331587",
+    "results/autonomous__autonomous_phase_sensitivity_and_source_closure.png": "5a12ab01dfa43fd756ee00451589b28b032d795b33a94724d7e575a8afcfb319",
+    "results/autonomous__autonomous_transport_rate_and_amplitude.png": "f49fabdeb8fdd699344cb05eb4b3911b51aa24f5f759b7e4fc3dab8275513007",
+    "results/case_summary.csv": "5a8f8e78a2043032a4adf520a9986d29f8baf6134ec1dd52151db98dc097ebca",
+    "results/oriented_phase_source_transport_edges.csv": "14ad8d58b45c057253b24cc37a0acac287a14509bb561c2f1ad9b95654e98677",
+    "results/original__shared_directional_transport.png": "381966f6b3896f73d67f3b1f220136d85dbe6d262aa1adb21ab9ea8be6ae0ae5",
+    "results/original__shared_oriented_source_components.png": "e1c25dd2182fc32c2cd3099aa60cc65f63e8c33300525e78dd476fe357ad7751",
+    "results/original__shared_phase_sensitivity_and_source_closure.png": "42b14eecb7b5efb59a64dee547aa1e4490b941d1e0f36c21cf9a9f92b277816f",
+    "results/original__shared_transport_rate_and_amplitude.png": "15ab74cc52dc6d8a6557e7d4adc75bd115facdfc0993669193f66504060949ec",
+    "results/phase_source_direction_nodes.csv": "e4b77db116896aff6ebee88f336c57ebe7764cebc91766c8d69dd53a30b0fbcb",
+    "results/report.json": "b72831e63d8e62af2492ceee7e7354be9cfb0f375e73d57a0631ab6764931b10"
+  }
+}
