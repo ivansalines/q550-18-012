@@ -1,0 +1,60 @@
+{
+  "version": "v18.54x",
+  "classification": "PRE_INTERPOLATION_FORCING_INVERSION_PHASE_GENEALOGY_DIAGNOSTIC_ONLY",
+  "parent_i_authenticated": true,
+  "parent_v_authenticated": true,
+  "provenance": [
+    {
+      "case": "original__shared",
+      "trace_nodes": 8961,
+      "phase_inversion_input": "authenticated trace z(t), g10(t), inferred omega, parametric forcing fc/fs",
+      "omega": 0.8443579166352809,
+      "unit_circle_defect": 4.0541914270164625e-10,
+      "min_basis_condition": 1.0,
+      "pre_spline_nodal_vs_historical_cubic_max": 7.105427357601002e-15,
+      "raw_metrics": {
+        "n": 2560,
+        "slope": -0.8443579153911892,
+        "residual_max": 4.1091841040952204e-10,
+        "residual_rms": 2.5266090709009597e-10,
+        "secant_residual_max": 6.680132003111794e-10,
+        "spline_on_nodes_max": 0.0,
+        "node_spacing_min": 0.003124999999997158,
+        "node_spacing_max": 0.0031250000000007105
+      },
+      "phase_source_file": "/tmp/Q550_v1854a_z_143x9ss4/scripts/tangent_source.py",
+      "phase_source_hash": "fdc0bbb9185536cef8ef9e9a23f72ebefc90f1ae561bb8e837bed694c8a40b66",
+      "phase_formula": "phi = z2 + z6 - phi0 - unwrap(atan2(s,c)); [c,s] solve 2x2 Gram forcing basis."
+    },
+    {
+      "case": "autonomous__autonomous",
+      "trace_nodes": 8961,
+      "phase_inversion_input": "authenticated trace z(t), g10(t), inferred omega, parametric forcing fc/fs",
+      "omega": 0.8443579166503944,
+      "unit_circle_defect": 4.106353035382426e-10,
+      "min_basis_condition": 1.0,
+      "pre_spline_nodal_vs_historical_cubic_max": 0.0,
+      "raw_metrics": {
+        "n": 2560,
+        "slope": -0.8443579153912926,
+        "residual_max": 4.1594194755134595e-10,
+        "residual_rms": 2.558175897661023e-10,
+        "secant_residual_max": 6.762892468259452e-10,
+        "spline_on_nodes_max": 0.0,
+        "node_spacing_min": 0.003124999999997158,
+        "node_spacing_max": 0.0031250000000007105
+      },
+      "phase_source_file": "/tmp/Q550_v1854a_z_143x9ss4/scripts/tangent_source.py",
+      "phase_source_hash": "fdc0bbb9185536cef8ef9e9a23f72ebefc90f1ae561bb8e837bed694c8a40b66",
+      "phase_formula": "phi = z2 + z6 - phi0 - unwrap(atan2(s,c)); [c,s] solve 2x2 Gram forcing basis."
+    }
+  ],
+  "raw_affinity_max": 4.1594194755134595e-10,
+  "scientific_cautions": [
+    "The authenticated 10D source used to invert the phase may itself encode a prescribed external driving phase.",
+    "Pre-spline raw phase is source-inverted, not an independently observed dynamical phase.",
+    "Small residuals establish affinity of the reconstructed nodal phase, not a constitutive phase law.",
+    "Omega is estimated from authenticated trajectory clock and is not a standalone identified physical constant.",
+    "Spline and PCHIP exactly match raw recovered node values; comparison between interpolators tests only interpolation."
+  ]
+}

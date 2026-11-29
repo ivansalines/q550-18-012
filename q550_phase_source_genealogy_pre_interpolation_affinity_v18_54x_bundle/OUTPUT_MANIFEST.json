@@ -1,0 +1,14 @@
+{
+  "version": "v18.54x",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "99d249e34b522f19cb9c4d1b859486c1cdc9365c95d23b17eeba33f981ea6be4",
+    "results/autonomous__autonomous_raw_decimation_stability.png": "b0422d74248bb92cc69fe88d1a3c22f8dfccd39d47ea3a68292f69db4bc333db",
+    "results/autonomous__autonomous_raw_vs_spline_affinity.png": "dcb1bd57b02dd0e937c92d3557a31bc67a261d40343395646712aab04e725cca",
+    "results/omega_inference_sensitivity.png": "786e8c99766b3a5b51e2f28e8b9b2cb4a2cb6293e47ab28776a5a2db627c2e33",
+    "results/original__shared_raw_decimation_stability.png": "5b0f7bcb8f684ccd1972c91bd9b55362bfd1105a0d248cf1fdb11c2046d29a7f",
+    "results/original__shared_raw_vs_spline_affinity.png": "6c25b04238c4d2643eac2d060d070834c638e5f679038d1c8411d11965df89b5",
+    "results/pre_interpolation_phase_nodes.csv": "bdd7a09799db0a9bd457506c273556a5b7eb147b742949e0ea8d2ae24e55159b",
+    "results/raw_affinity_decimation_and_omega_sensitivity.csv": "496f8332cae20602ef9a15e9abcdb0a8228ea62e5353b5514d1a992151e35c0e",
+    "results/report.json": "62df297f7b92c5d96648e3827a2cd6a4b364147df814cf12c5758adf8db5342e"
+  }
+}
