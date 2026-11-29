@@ -1,0 +1,2 @@
+# v18.54v genealogy
+The authenticated v18.54u sendback is embedded and SHA-256 checked. The physical parent v18.54i fix1 is embedded from the prior v18.54u execution bundle, preserving the material RHS / reconstructed trace ancestry. No historical parent is silently fetched. Parent T remains embedded for v18.54u inherited authentication checks. Scripts are functionally inherited from v18.54u and the v18.54v audit explicitly extends the phase-source protocol.

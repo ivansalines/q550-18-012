@@ -1,0 +1,15 @@
+{
+  "version": "v18.54v",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "bde17ece373d727576bc67c1633bcc225e1f9846f3481d1bf819cdbd9ee71b0f",
+    "results/autonomous__autonomous_long_horizon_q_error.png": "c1691fa916317a2128bd63939601bcfc6dbc5fa0fa3ff7dff8a27ac42075596f",
+    "results/autonomous__autonomous_phase_extrapolation.png": "27886ae22a7fe5253ed3fcdc417869c795f680dc6e1a159c287f5d0dce3346a4",
+    "results/endpoint_error_vs_horizon.png": "da1845104f63a850490096b71ee85bfc93b8ed255b7e11ac0be2c14909927874",
+    "results/endpoint_phase_law_comparison.csv": "fd1847d8fd20a12b3dbee91f363ea4b8c67378985b5ba74aa048bd71cc1d07ba",
+    "results/long_horizon_phase_trajectories.csv": "9aaf014d18036ea6661e26055c28dcc779e41a72b80abd8ef051b184bc2966cf",
+    "results/original__shared_long_horizon_q_error.png": "055ba3d04fdd923161fbc07e27dc8c809e4a8aa45d1e66ac89750f590f4bd5d2",
+    "results/original__shared_phase_extrapolation.png": "c4f4cd825b23a809a1b7d6a091a02729ae745c84ba810531e735752ee35a862b",
+    "results/report.json": "97855b9febf58158b82eefbbb070e22b2bbdea65354bcac0f61d3d65462dd60b",
+    "results/velocity_error_vs_horizon.png": "f4117f3f9b9291b99a682586a3c66214157d18939624d7cab507ab99089e2473"
+  }
+}
