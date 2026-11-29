@@ -1,0 +1,11 @@
+case,xi_513,xi_129,err_129,xi_257,err_257,stable_three_grids
+original__shared,14.8125,,1.78125,14.8125,0.0,False
+original__shared,16.625,16.59375,0.03125,16.625,0.0,True
+original__shared,18.40625,18.40625,0.0,18.40625,0.0,True
+original__shared,19.921875,19.90625,0.015625,19.90625,0.015625,True
+original__shared,21.5625,21.53125,0.03125,21.5625,0.0,True
+autonomous__autonomous,14.8125,,1.78125,14.8125,0.0,False
+autonomous__autonomous,16.625,16.59375,0.03125,16.625,0.0,True
+autonomous__autonomous,18.40625,18.40625,0.0,18.40625,0.0,True
+autonomous__autonomous,19.921875,19.90625,0.015625,19.90625,0.015625,True
+autonomous__autonomous,21.5625,21.53125,0.03125,21.5625,0.0,True

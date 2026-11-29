@@ -1,0 +1,510 @@
+{
+  "version": "v18.55g",
+  "classification": "LOCAL_PHASE_DRIFT_AMPLITUDE_SPACING_NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_v18_55e_authenticated": true,
+  "parent_v18_55f_authenticated": true,
+  "question": "Is amplitude-spacing modulation robust across resolutions and observation prescriptions?",
+  "grid_rows": [
+    {
+      "case": "original__shared",
+      "n_nodes": 129,
+      "peak_count": 4,
+      "mean_spacing": 1.6458333333333333,
+      "spacing_cv": 0.0780305569996073,
+      "max_spacing": 1.8125,
+      "min_spacing": 1.5,
+      "max_abs_adjacent_spacing_change": 0.3125,
+      "amplitude_range": 0.0019004691626775998,
+      "max_amplitude": 0.0042490856268102
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 257,
+      "peak_count": 5,
+      "mean_spacing": 1.6875,
+      "spacing_cv": 0.07290748031492418,
+      "max_spacing": 1.8125,
+      "min_spacing": 1.5,
+      "max_abs_adjacent_spacing_change": 0.28125,
+      "amplitude_range": 0.0019296981596425996,
+      "max_amplitude": 0.0042814885289317
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "peak_count": 5,
+      "mean_spacing": 1.6875,
+      "spacing_cv": 0.07021180966714399,
+      "max_spacing": 1.8125,
+      "min_spacing": 1.515625,
+      "max_abs_adjacent_spacing_change": 0.265625,
+      "amplitude_range": 0.0019304079378344003,
+      "max_amplitude": 0.0042840745932153
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 129,
+      "peak_count": 4,
+      "mean_spacing": 1.6458333333333333,
+      "spacing_cv": 0.0780305569996073,
+      "max_spacing": 1.8125,
+      "min_spacing": 1.5,
+      "max_abs_adjacent_spacing_change": 0.3125,
+      "amplitude_range": 0.0019032362881433004,
+      "max_amplitude": 0.0042529932697448
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 257,
+      "peak_count": 5,
+      "mean_spacing": 1.6875,
+      "spacing_cv": 0.07290748031492418,
+      "max_spacing": 1.8125,
+      "min_spacing": 1.5,
+      "max_abs_adjacent_spacing_change": 0.28125,
+      "amplitude_range": 0.0019316516436446995,
+      "max_amplitude": 0.0042845895827667
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "peak_count": 5,
+      "mean_spacing": 1.6875,
+      "spacing_cv": 0.07021180966714399,
+      "max_spacing": 1.8125,
+      "min_spacing": 1.515625,
+      "max_abs_adjacent_spacing_change": 0.265625,
+      "amplitude_range": 0.0019324638219585999,
+      "max_amplitude": 0.0042871804107562
+    }
+  ],
+  "descriptive_associations": [
+    {
+      "case": "original__shared",
+      "n_nodes": 129,
+      "association": "peak_amplitude_vs_next_interval",
+      "sample_count": 3,
+      "r_pearson": 0.8759484268359727,
+      "permutation_p_descriptive": 0.3333333333333333,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 129,
+      "association": "peak_amplitude_vs_previous_interval",
+      "sample_count": 3,
+      "r_pearson": 0.999940481321146,
+      "permutation_p_descriptive": 0.16666666666666666,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 129,
+      "association": "peak_amplitude_vs_next_interval_drift",
+      "sample_count": 2,
+      "r_pearson": null,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 257,
+      "association": "peak_amplitude_vs_next_interval",
+      "sample_count": 4,
+      "r_pearson": 0.7503806823593206,
+      "permutation_p_descriptive": 0.25,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 257,
+      "association": "peak_amplitude_vs_previous_interval",
+      "sample_count": 4,
+      "r_pearson": 0.6555326618650262,
+      "permutation_p_descriptive": 0.2916666666666667,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 257,
+      "association": "peak_amplitude_vs_next_interval_drift",
+      "sample_count": 3,
+      "r_pearson": -0.9917435663161206,
+      "permutation_p_descriptive": 0.3333333333333333,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "association": "peak_amplitude_vs_next_interval",
+      "sample_count": 4,
+      "r_pearson": 0.7877649268644961,
+      "permutation_p_descriptive": 0.25,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "association": "peak_amplitude_vs_previous_interval",
+      "sample_count": 4,
+      "r_pearson": 0.6765455306277742,
+      "permutation_p_descriptive": 0.2916666666666667,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "association": "peak_amplitude_vs_next_interval_drift",
+      "sample_count": 3,
+      "r_pearson": -0.9870474402087096,
+      "permutation_p_descriptive": 0.3333333333333333,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 129,
+      "association": "slope_vs_small_channel_rate_full_profile",
+      "sample_count": 127,
+      "r_pearson": -0.1944485416182297,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 129,
+      "association": "linearly_detrended_slope_vs_small_channel_rate",
+      "sample_count": 127,
+      "r_pearson": -0.19382224977574986,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 257,
+      "association": "slope_vs_small_channel_rate_full_profile",
+      "sample_count": 255,
+      "r_pearson": -0.18101640547468245,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 257,
+      "association": "linearly_detrended_slope_vs_small_channel_rate",
+      "sample_count": 255,
+      "r_pearson": -0.18053298136222412,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "association": "slope_vs_small_channel_rate_full_profile",
+      "sample_count": 511,
+      "r_pearson": -0.17104517290199964,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "association": "linearly_detrended_slope_vs_small_channel_rate",
+      "sample_count": 511,
+      "r_pearson": -0.17070045063282896,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 129,
+      "association": "peak_amplitude_vs_next_interval",
+      "sample_count": 3,
+      "r_pearson": 0.8759396521341559,
+      "permutation_p_descriptive": 0.3333333333333333,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 129,
+      "association": "peak_amplitude_vs_previous_interval",
+      "sample_count": 3,
+      "r_pearson": 0.9999501012240822,
+      "permutation_p_descriptive": 0.16666666666666666,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 129,
+      "association": "peak_amplitude_vs_next_interval_drift",
+      "sample_count": 2,
+      "r_pearson": null,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 257,
+      "association": "peak_amplitude_vs_next_interval",
+      "sample_count": 4,
+      "r_pearson": 0.7506804904557172,
+      "permutation_p_descriptive": 0.25,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 257,
+      "association": "peak_amplitude_vs_previous_interval",
+      "sample_count": 4,
+      "r_pearson": 0.655560211257563,
+      "permutation_p_descriptive": 0.2916666666666667,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 257,
+      "association": "peak_amplitude_vs_next_interval_drift",
+      "sample_count": 3,
+      "r_pearson": -0.9916222303088739,
+      "permutation_p_descriptive": 0.3333333333333333,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "association": "peak_amplitude_vs_next_interval",
+      "sample_count": 4,
+      "r_pearson": 0.7880668319783775,
+      "permutation_p_descriptive": 0.25,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "association": "peak_amplitude_vs_previous_interval",
+      "sample_count": 4,
+      "r_pearson": 0.6766186523937903,
+      "permutation_p_descriptive": 0.2916666666666667,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "association": "peak_amplitude_vs_next_interval_drift",
+      "sample_count": 3,
+      "r_pearson": -0.9868954912590491,
+      "permutation_p_descriptive": 0.3333333333333333,
+      "declared_insufficient_n": true
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 129,
+      "association": "slope_vs_small_channel_rate_full_profile",
+      "sample_count": 127,
+      "r_pearson": -0.19457948194580127,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 129,
+      "association": "linearly_detrended_slope_vs_small_channel_rate",
+      "sample_count": 127,
+      "r_pearson": -0.19395363437059454,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 257,
+      "association": "slope_vs_small_channel_rate_full_profile",
+      "sample_count": 255,
+      "r_pearson": -0.18112965090770797,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 257,
+      "association": "linearly_detrended_slope_vs_small_channel_rate",
+      "sample_count": 255,
+      "r_pearson": -0.18064389904311767,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "association": "slope_vs_small_channel_rate_full_profile",
+      "sample_count": 511,
+      "r_pearson": -0.17114964376651523,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "association": "linearly_detrended_slope_vs_small_channel_rate",
+      "sample_count": 511,
+      "r_pearson": -0.17080116625615732,
+      "permutation_p_descriptive": null,
+      "declared_insufficient_n": false
+    }
+  ],
+  "phase_sensitivity": [
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "smoothing_xi": 0.12,
+      "detrend_order": 1,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.6702955620010678,
+      "std_phase_rate": 0.6602423667460299,
+      "min_phase_rate": 2.5406898867275345,
+      "max_phase_rate": 5.1921523450458835,
+      "valid_points": 637
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "smoothing_xi": 0.12,
+      "detrend_order": 2,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.6776554800215226,
+      "std_phase_rate": 0.5749139276122992,
+      "min_phase_rate": 2.461252081968979,
+      "max_phase_rate": 4.779302613387358,
+      "valid_points": 637
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "smoothing_xi": 0.2,
+      "detrend_order": 1,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.670323009107624,
+      "std_phase_rate": 0.660031522345307,
+      "min_phase_rate": 2.5412409537203473,
+      "max_phase_rate": 5.191859335708955,
+      "valid_points": 637
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "smoothing_xi": 0.2,
+      "detrend_order": 2,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.677685679436204,
+      "std_phase_rate": 0.5747422397360075,
+      "min_phase_rate": 2.461464651696133,
+      "max_phase_rate": 4.779299166405167,
+      "valid_points": 637
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "smoothing_xi": 0.32,
+      "detrend_order": 1,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.6704940367055316,
+      "std_phase_rate": 0.6588051969494024,
+      "min_phase_rate": 2.5429747309680693,
+      "max_phase_rate": 5.190671735931801,
+      "valid_points": 637
+    },
+    {
+      "case": "original__shared",
+      "n_nodes": 513,
+      "smoothing_xi": 0.32,
+      "detrend_order": 2,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.677872284709433,
+      "std_phase_rate": 0.5737466926363659,
+      "min_phase_rate": 2.464133524381708,
+      "max_phase_rate": 4.779837159563954,
+      "valid_points": 637
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "smoothing_xi": 0.12,
+      "detrend_order": 1,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.670270876504219,
+      "std_phase_rate": 0.6603018617247253,
+      "min_phase_rate": 2.5399289492749517,
+      "max_phase_rate": 5.191787458533099,
+      "valid_points": 637
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "smoothing_xi": 0.12,
+      "detrend_order": 2,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.6776398063172846,
+      "std_phase_rate": 0.5749146154872946,
+      "min_phase_rate": 2.4604820426039,
+      "max_phase_rate": 4.7788483554004415,
+      "valid_points": 637
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "smoothing_xi": 0.2,
+      "detrend_order": 1,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.6702983187696763,
+      "std_phase_rate": 0.6600904889144185,
+      "min_phase_rate": 2.5404797695802017,
+      "max_phase_rate": 5.191122117688906,
+      "valid_points": 637
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "smoothing_xi": 0.2,
+      "detrend_order": 2,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.6776700029241502,
+      "std_phase_rate": 0.5747423684120164,
+      "min_phase_rate": 2.4606955088088966,
+      "max_phase_rate": 4.778831037566761,
+      "valid_points": 637
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "smoothing_xi": 0.32,
+      "detrend_order": 1,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.670469339146496,
+      "std_phase_rate": 0.6588611772948482,
+      "min_phase_rate": 2.5422125197290484,
+      "max_phase_rate": 5.189945643895612,
+      "valid_points": 637
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_nodes": 513,
+      "smoothing_xi": 0.32,
+      "detrend_order": 2,
+      "trim_xi": 0.8,
+      "mean_phase_rate": 3.677856613895262,
+      "std_phase_rate": 0.5737435175904433,
+      "min_phase_rate": 2.463362843663873,
+      "max_phase_rate": 4.779386591198772,
+      "valid_points": 637
+    }
+  ],
+  "stable_peak_count_by_case": {
+    "original__shared": 4,
+    "autonomous__autonomous": 4
+  },
+  "limitations": [
+    "Amplitude-spacing correlations have at most four event pairs; they are not evidence of a constitutive coupling.",
+    "The shared scalar overlap geometry is not independent material evidence of viscosity or energy dissipation.",
+    "The two cases are not independent replications.",
+    "Hilbert phase is model-dependent and may have edge artifacts.",
+    "Correlations of smooth profiles are not inferential statistics for correlated samples."
+  ]
+}

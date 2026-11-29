@@ -1,0 +1,22 @@
+{
+  "version": "v18.55g",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "dd314ffded25c039fb461dbe3e30791aaa06d5dbd3a99a5e3bfe609e13a84f2d",
+    "results/autonomous__autonomous_amplitude_spacing.png": "aff1e0d0ed49824caf456d6a93e71396e4b9622dc013914a0244d8f880be0cb9",
+    "results/autonomous__autonomous_hilbert_phase_grid.png": "92fbbe531dc568f71f38cf2664fb802a763f3ba52c405d0f9a8c3f48bf650689",
+    "results/autonomous__autonomous_hilbert_rate_grid.png": "09d2ffa4775298c9c30b5b3bf6bdbb1751662d325457d13a0c12cf68f2e12815",
+    "results/autonomous__autonomous_hilbert_sensitivity.png": "9932f365fcd9f8e7e557ea5a9ccfd8257a9ccf7887b240cf9c43a553974c81d7",
+    "results/autonomous__autonomous_spacing_drift.png": "299af4551ed281d993fb134a545ba0c57b3a57f1bc3cfc2e75a5fe40c58a9bdc",
+    "results/cross_grid_matched_peak_identity.csv": "8c8b594e85b1a12423b562e90d98a4629a80f3379cd5463fa8d7e75e76ea0f71",
+    "results/descriptive_associations.csv": "53b5e329457b4cb712e925a3183549fe8c9f679961dc2891fb2627658d62ddc1",
+    "results/grid_spacing_drift.csv": "2bc750dc2d4c4dc6d1428de657cd67991653b6bc754bbc03ec7b5a6a728a5bab",
+    "results/hilbert_phase_window_sensitivity.csv": "37e8a978428ba301055a1b396f33e31f786680b0ce8a3f1c9df77bac8f22d628",
+    "results/original__shared_amplitude_spacing.png": "8c2588b3224cd9d3b7aac1f4c87d04f71803e3c54e9a57f97e5acf61f946c98a",
+    "results/original__shared_hilbert_phase_grid.png": "ea85aad0477aa2009fba249a2a0f60eba7f2782becda98a6ba8fc8a302a19d6c",
+    "results/original__shared_hilbert_rate_grid.png": "9c23290a70eeddd4724e8f740116ca78eb43f2fcf4f264792b036a591f459080",
+    "results/original__shared_hilbert_sensitivity.png": "4783b2c5079477015a5771ff4e3040ff4d444c2ced0e8241b7dc10a84ce99b44",
+    "results/original__shared_spacing_drift.png": "299af4551ed281d993fb134a545ba0c57b3a57f1bc3cfc2e75a5fe40c58a9bdc",
+    "results/peak_amplitude_interval_pairs.csv": "3baa3f1eea73f19c865da5cd89d00e9b500ef302fa3aad2d5480177d0f83639f",
+    "results/report.json": "1ae8e2109093d645d46db057415816303cab4dfb5375b645eddd4be90a1c3cec"
+  }
+}
