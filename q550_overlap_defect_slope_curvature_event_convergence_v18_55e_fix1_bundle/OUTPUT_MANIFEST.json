@@ -1,0 +1,22 @@
+{
+  "version": "v18.55e",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "d073ffdc288ba02202d6442568de7b7036428a2fac7cf5c19b35aef948bd9202",
+    "results/autonomous__autonomous_curvature_refinement.png": "622baa7db24495614293bc1b03c87d21ccc7b09bc911712799ebf2800e040554",
+    "results/autonomous__autonomous_curvature_smoothing_sensitivity.png": "172d275b8d35a2091dee68c3dd6aa5a6d93ce09f00f68ce7fa84b8a2be6189b2",
+    "results/autonomous__autonomous_event_small_channel_overlay.png": "66d52c2c4efad41b7195bb07c199206d2196f5ac75b8564eae6656801a1fe7c7",
+    "results/autonomous__autonomous_normalized_refinement.png": "eae6c1148164962fcf5ebc0029ec990644ae142e1dbe856e43685f1fd8cb8bea",
+    "results/autonomous__autonomous_raw_refinement.png": "ad1b9682db281509e47e53ce385435ec5dcc6388e35a63c882921727f28b9609",
+    "results/autonomous__autonomous_slope_refinement.png": "ab8511533619bb971f58ac748101197340691021525b4d9fb8634fe403597305",
+    "results/original__shared_curvature_refinement.png": "ccaaf7ad25ee7240015347ec5eed464da2d90a68d207702d63722b97d361a1f2",
+    "results/original__shared_curvature_smoothing_sensitivity.png": "f789c0f5a28825013e9095eb239d1e129823ac3cb322b86508cd9f162d7b245a",
+    "results/original__shared_event_small_channel_overlay.png": "f3a673a05515589bb15e20b04c8b8efe591155547d7a777c5466a1a2436a8c52",
+    "results/original__shared_normalized_refinement.png": "2cc6dd1c4f3e21af6d542d3193f0e974a114436c5cf10214ad098b9c23316eb3",
+    "results/original__shared_raw_refinement.png": "aaa2433fcc8368a4db7dbd1dfd4a87f910337e8b0dc8c267c914ed29aca40710",
+    "results/original__shared_slope_refinement.png": "b08a4c5eec7905080940b66db6c7040e8915a60f8f76fef6d9870540b364869f",
+    "results/overlap_events.csv": "22f89d4420bf8333f9a222bdbe2acacfb7cf2f55e4f14757d6209fda71624c87",
+    "results/overlap_profiles.csv": "16dd18aa57ad1993630c607d1883d816102a806d91fb3177cb7732b35a302907",
+    "results/report.json": "55d2af82cceb9837034b5922f540853de1587bff2df07ae48e442111cfb3e7cd",
+    "results/sampling_summary.csv": "495a5acd4daca598dc44dc52fc50e5a58100a9d564bdcd26ba0852186a793bab"
+  }
+}
