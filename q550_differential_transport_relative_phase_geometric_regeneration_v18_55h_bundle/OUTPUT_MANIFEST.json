@@ -1,0 +1,27 @@
+{
+  "version": "v18.55h",
+  "hash_algorithm": "sha256",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "1c929775e41ccebc074d286ccde6f626f11064626a98df89a581e0c4fb3a8c80",
+    "results/autonomous__autonomous_conditional_relative_phase.png": "25fe48b96d0718adf0d1be3c98c85b5fc5f9a9248b95c0661afcbe35935b0446",
+    "results/autonomous__autonomous_event_observables_overlay.png": "02f0fff0f34b34c64f52936cd5b4180fb2ecff96bd93eb3a812044a3f07e7141",
+    "results/autonomous__autonomous_internal_spin_grid_refinement.png": "931354aee46fa506c314451151855c6484d0e2ce2d1894c18537e30b78bfac14",
+    "results/autonomous__autonomous_ordered_frame_differential_rates.png": "f84397635d662c0cb95b4a9b429a3749cccf07b9a02588c591917c0852c03c48",
+    "results/autonomous__autonomous_plane_speed_grid_refinement.png": "1d32f8d2b1882c2c28202bf5a84defaa32522da5093b4f36e6d02d3215437f89",
+    "results/autonomous__autonomous_projector_bivector_identity.png": "a1d17533e37ef5f6e7ba20bb45290a6c2c34798dc3274a507bfcf9e5d6ef7999",
+    "results/autonomous__autonomous_transverse_response_components.png": "f39b13e769c69514bbc8222b592d8f7c536d0738d522d8e860ee1602ff29e729",
+    "results/differential_transport_grid_convergence.csv": "58a1a96c3cef771bc875aab6632fddbeda9c1aaa728bfa118b873d99f208fa0a",
+    "results/geometric_identity_and_case_summary.csv": "f258d419be444d62fbc9b6ec4a4f6e08dbb5bc5c7e0eeac1393c16d63cbf8032",
+    "results/model_frame_geometry_nodes.csv": "72c2b2dd0c251e531790d86fee44dbde6683ddf7d3c1617aa8d44192c3339ca7",
+    "results/original__shared_conditional_relative_phase.png": "7f7c8f79c91b414ca6ff9b9b01c9c63214e68aacfd5757e5da9e40575cb38d91",
+    "results/original__shared_event_observables_overlay.png": "661b4cae0e3bc49bd04d42e4d3fb9d9470c0dccfb82d9d0fe975927891543981",
+    "results/original__shared_internal_spin_grid_refinement.png": "11e1ad05212166118afbccbad794a0e142aa2a2d794fe60f857cf79639356611",
+    "results/original__shared_ordered_frame_differential_rates.png": "7e2f7707e94e86fcd1cb496250e1087c94dfa412340b6df2677538210b2e7394",
+    "results/original__shared_plane_speed_grid_refinement.png": "3985f0fd65c881112b9f9747fbef182b8e9a30cdd7bcc7219d920ca5bd1e9b09",
+    "results/original__shared_projector_bivector_identity.png": "19844a34000237d448b98a3d3146579b403c571ae14b5e4d7a9dd704e0977673",
+    "results/original__shared_transverse_response_components.png": "04dd82a2e1bcbb2b411686c240ba1bb981a218c3bf873463a724a3eb985186eb",
+    "results/overlap_events_vs_model_frame.csv": "718bfa4c33b69d193aaa7e319e8899fbad77eeab7bffa263a8c8e3e400eb3947",
+    "results/relative_phase_window_sensitivity.csv": "a1f4378ed72230597538a7e2ba234394c31eeabf6b173f529dd06f7ac199c8fe",
+    "results/report.json": "e212a9fa9e890af88d6527f2c8f2181f17c2ccc422e1c4c1afd65901414b1d0b"
+  }
+}
