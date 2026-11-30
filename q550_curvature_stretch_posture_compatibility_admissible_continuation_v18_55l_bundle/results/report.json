@@ -1,0 +1,95 @@
+{
+  "version": "v18.55l",
+  "title": "Curvature\u2013Stretch\u2013Posture Compatibility & Admissible Continuation Audit",
+  "classification": "GEOMETRIC_RANK2_PROJECTOR_AND_PROJECTED_CURVE_COMPATIBILITY_DIAGNOSTIC_ONLY",
+  "sources": {
+    "parent_k": "authenticated local k diagnostic from genuine i/h model source",
+    "parent_i": "genuine server-generated model-plane Gram matrices",
+    "parent_h": "genuine server-generated model-plane differential rates",
+    "reintegrated_physics": false
+  },
+  "case_summaries": [
+    {
+      "case": "original__shared",
+      "n_primary": 513,
+      "four_view_prediction_max_residual": 1.4109349690952686e-15,
+      "rank_completion_max_residual": 7.641413480183729e-10,
+      "rank_completion_fraction_under_tolerance": 1.0,
+      "reference_max_circularity": 0.9724418626785445,
+      "best_view_max_circularity": 0.9738241125316315,
+      "best_view_min_circular_deficit": 0.02617588746836852,
+      "exact_circular_view_found": 0,
+      "max_projected_differential_speed_to_plane_bound_ratio": 0.6557471147288105,
+      "num_reference_near_circle": 130,
+      "xi_range": [
+        14.471875,
+        22.46875
+      ]
+    },
+    {
+      "case": "autonomous__autonomous",
+      "n_primary": 513,
+      "four_view_prediction_max_residual": 1.280973189656179e-15,
+      "rank_completion_max_residual": 7.662046347654751e-10,
+      "rank_completion_fraction_under_tolerance": 1.0,
+      "reference_max_circularity": 0.9724402383721786,
+      "best_view_max_circularity": 0.9738232448970014,
+      "best_view_min_circular_deficit": 0.02617675510299855,
+      "exact_circular_view_found": 0,
+      "max_projected_differential_speed_to_plane_bound_ratio": 0.6557469186253585,
+      "num_reference_near_circle": 130,
+      "xi_range": [
+        14.471875,
+        22.46875
+      ]
+    }
+  ],
+  "figure_count": 13,
+  "figure_files": [
+    "original__shared__observer_family_circle_optimization.png",
+    "original__shared__four_view_rank2_admissibility.png",
+    "original__shared__curve_speed_curvature_posture.png",
+    "original__shared__tangential_normal_vs_model_amplitude_spin.png",
+    "original__shared__anisotropy_gap_phase_portrait.png",
+    "original__shared__necessary_circle_reachability_and_rate_bound.png",
+    "autonomous__autonomous__observer_family_circle_optimization.png",
+    "autonomous__autonomous__four_view_rank2_admissibility.png",
+    "autonomous__autonomous__curve_speed_curvature_posture.png",
+    "autonomous__autonomous__tangential_normal_vs_model_amplitude_spin.png",
+    "autonomous__autonomous__anisotropy_gap_phase_portrait.png",
+    "autonomous__autonomous__necessary_circle_reachability_and_rate_bound.png",
+    "original_autonomous_view_family_compatibility_comparison.png"
+  ],
+  "event_count": 2,
+  "node_rows": 1798,
+  "geometry": {
+    "view_family": "G(theta)=cos(theta)^2 G0 + sin(theta)^2 G90 + sin(theta)cos(theta) M; M inferred from 15-deg and tested at 30-deg",
+    "completion": "4x4 B=[[G0,M/2+aJ],[M/2-aJ,G90]] must be a positive semidefinite contraction of rank<=2, with one eigenvalue 1 in 5D",
+    "view_optimized_circularity": "max over viewing tilt theta in [0,180] only; not model physical circularity",
+    "projected_stretch": "ds_G/dxi=||dG/dxi||_F in 3D Sym(2) state space; NOT material strain",
+    "projected_curvature": "kappa_G=||normal component of d2G/dxi2|| / ||dG/dxi||^2, after Gaussian smoothing; NOT curvature of a spatial elastic filament",
+    "model_amplitude": "bmag, log amplitude rate from h are model phase-source rates, NOT elastic strain",
+    "projected_vs_intrinsic_rate_bound": "||Gprime||F<=||Pprime||F=sqrt(2)*model plane_speed in the differentiable limit",
+    "near_circle_reachability": "distance from G to nearest isotropic symmetric 2x2 matrix versus integrated actual path-speed budget; necessary not sufficient"
+  },
+  "decisions": {
+    "four_view_geometric_constraints": "TESTED",
+    "rank2_matrix_completion": "NUMERICALLY_TESTED",
+    "apparent_circle_avoidance_or_force": "NOT IDENTIFIED",
+    "physical_elastic_tension_redirection": "NOT TESTABLE FROM SUPPLIED GRAM DATA",
+    "mobile_variational_minimum": "NOT IDENTIFIED",
+    "material_stretch_curvature_relation": "NOT MEASURED",
+    "admissible_geometric_family": "CONSTRAINED CONTINUUM; not proof of a finite number of branches"
+  },
+  "limitations": [
+    "Four-view interpolation identity is algebraic consequence of pre-selected observer geometry, not independent physical corroboration.",
+    "Rank2 PSD completion is a necessary geometric condition; it does not establish dynamical accessibility or full physical admissibility.",
+    "Observer optimization varies a mathematical display plane, not the physical trajectory.",
+    "Curvature is calculated in the 3D space of 2x2 Gram matrices, not the spatial curvature of a material field.",
+    "The model-derived amplitude of b cannot be interpreted as a longitudinal elastic strain without constitutive and spatial constraints.",
+    "Near-circle spectral degeneracy prevents a stable director-based pitch rate.",
+    "129/257/513 are nested samples of one inherited path; they are not independent replications.",
+    "Curvature is ill-conditioned when projected Gram-state arclength speed approaches zero; display masks rates <=0.05.",
+    "No stress tensor, minimization functional, or fixed/mobile minimum established."
+  ]
+}

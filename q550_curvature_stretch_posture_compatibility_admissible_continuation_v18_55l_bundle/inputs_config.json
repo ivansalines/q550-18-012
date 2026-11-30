@@ -1,0 +1,33 @@
+{
+  "version": "v18.55l",
+  "parent_k_filename": "v18_55k_authenticated_local_diagnostic_sendback.zip",
+  "parent_k_sha256": "94de1ff600743e63817ca22f41918ce491066984b9558bfc90f859964fac785b",
+  "parent_i_filename": "v18_55i_authenticated_server_sendback.zip",
+  "parent_i_sha256": "161218187a1406ca9b1c1a6068f31b58ffa120631574ba87e447dd7540bb4708",
+  "parent_h_filename": "v18_55h_fix1_authenticated_server_sendback.zip",
+  "parent_h_sha256": "abb888f7ea2dc1a33e82c3c264d8129fc33df7802e8653c8ae293e2f99c517fe",
+  "cases": [
+    "original__shared",
+    "autonomous__autonomous"
+  ],
+  "sampling_grids": [
+    129,
+    257,
+    513
+  ],
+  "views": [
+    "tilt_00deg",
+    "tilt_15deg",
+    "tilt_30deg",
+    "tilt_90deg"
+  ],
+  "primary_nodes": 513,
+  "curvature_smoothing_xi": 0.18,
+  "near_circle_threshold": 0.9,
+  "xi_horizon": 0.25,
+  "numerical_rank_completion_tol": 2e-06,
+  "no_new_physical_integration": true,
+  "material_strain_defined": false,
+  "constitutive_stress_defined": false,
+  "variational_minimum_defined": false
+}

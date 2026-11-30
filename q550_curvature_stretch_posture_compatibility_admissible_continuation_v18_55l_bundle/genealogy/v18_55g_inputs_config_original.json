@@ -1,0 +1,24 @@
+{
+  "version": "v18.55g",
+  "cases": [
+    "original__shared",
+    "autonomous__autonomous"
+  ],
+  "resolutions": [
+    129,
+    257,
+    513
+  ],
+  "event_matching_tolerance": 0.125,
+  "phase_windows_xi": [
+    0.12,
+    0.2,
+    0.32
+  ],
+  "hilbert_trend_orders": [
+    1,
+    2
+  ],
+  "phase_trim_xi": 0.8,
+  "hypothesis": "coupled-field viscosity is an untested physical analogy; diagnose descriptive phase/spacing only"
+}

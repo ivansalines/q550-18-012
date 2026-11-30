@@ -1,0 +1,12 @@
+# Q550 v18.55l — Scientific decision rules
+
+1. **Source genealogy must pass.** K's 73 source entries are SHA256 authenticated, K/I/H sendback archives and all declared output entries authenticated before use; no physics re-integration.
+2. **View-family exactness is algebraic, not a physical certificate.** At every model node, the 30-degree Gram matrix must agree with the matrix reconstructed from 0/15/90 degrees. A failure signals source, observer-basis, or calculation inconsistency.
+3. **Rank-2 PSD compression is necessary, not sufficient.** The 4x4 compressed Gram matrix must have eigenvalues [0,0,lambda,1], lambda in [0,1], after completing its missing antisymmetric cross component. The completion is numerical and can be non-identifiable in degenerate cases.
+4. **Tilt optimization is not unconstrained observation.** A max circularity computed on theta∈[0,180°] applies only to the fixed one-parameter observer family defined by parent i. It says nothing about all planes in the Grassmannian Gr(2,5), and cannot rule out an exact circle at unsampled xi.
+5. **Material stretch versus curve-speed.** ds_G/dxi measures parametrization speed of a projected 2x2 Gram-matrix curve. Do not interpret as a longitudinal strain, plasticity, viscosity, or elastic tension.
+6. **Curvature conditioning.** Gram-state curvature diverges at vanishing state-space speed; display excludes rates at or below 0.05, while numerical full values remain in CSV and must be read with a conditioning flag. Do not interpret spikes as physical geometric singularities.
+7. **Kinematic inequalities.** The compressed speed bound is a necessary differential inequality; comparisons of finite-difference estimates with inherited h rates are diagnostics and may have discretization bias. The 0.25-xi path budget is a necessary observed-path bound, not a sufficient reachability proof or alternate dynamics.
+8. **No constitutive inference.** None of these tests measures an elastic stress or proves repulsion from cirularity, or that a minimum moves as constraints evolve.
+9. **No artificial replication.** N=129,257,513 share physical-source nodes; original/autonomous cases reuse a common model lineage. Do not interpret agreement as independent experimental replication.
+10. **Conclusion class.** Even perfect compatibility means only `GEOMETRIC_RANK2_PROJECTOR_AND_PROJECTED_CURVE_COMPATIBILITY_DIAGNOSTIC_ONLY`. To select among feasible continuations requires a model-based vector field, material constraints and energy/variational functional.

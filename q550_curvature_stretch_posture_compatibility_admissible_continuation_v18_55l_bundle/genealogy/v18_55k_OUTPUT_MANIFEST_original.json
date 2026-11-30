@@ -1,0 +1,30 @@
+{
+  "version": "v18.55k",
+  "hash_algorithm": "sha256",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "99999b322808cb8efa433f3ee49216e6562a9e44903388166abf8874bd2ea70d",
+    "results/autonomous__autonomous__circularity_four_view_closure_thresholds.png": "407ecd1aad1144b6cbaed7236b095b5ec86c44a206a21db5f0cb31526cd927f3",
+    "results/autonomous__autonomous__circularity_vs_plane_speed_trajectory.png": "b6fd9f92cffed67b519fd50abb8fc36bcfa320b8b5806f572f9713edf5be5dc7",
+    "results/autonomous__autonomous__near_circle_conditioning.png": "c04f4cd6297bf6a783c3a4a9451d59aaa05fc2eb1c73653ce26251d6977bbd2e",
+    "results/autonomous__autonomous__near_circular_dwell_intervals.png": "397f8a176369508c6e00ee2a867adacdcf23f2045274d4b6cbc2aab9f3032295",
+    "results/autonomous__autonomous__nested_sampling_raw_circularity.png": "df667fdc68f52f6d676cf162bb7aa8357c267905b03a2800f5e09102ddcb3e1b",
+    "results/autonomous__autonomous__projection_turnback_vs_model_5d_transport.png": "0eb62ed583ef597d273c28a225d911987eec1026ebdb3b04e3c85d9d0eb0592c",
+    "results/autonomous__autonomous__tilt_00deg__turnback_slope_curvature.png": "1820c147e976fa224a7a06ecd3b2ddfa03b29b2b90e4617678d99142fbbdc8e3",
+    "results/autonomous__autonomous__tilt_90deg__turnback_slope_curvature.png": "693da332300e8c267275bfa1b30dda01d85fc6d7c7ff3c8910c1f83a11c4d05e",
+    "results/circularity_threshold_dwell_runs.csv": "fd2c9f5bedfd904e0ff009000983c70584d04646f14b6de09fe69d049fdc24fb",
+    "results/event_refinement_matches.csv": "02f32c85a9b16c8c837652e5c51c8765c200a5666b387a4ab68c40bd15a28977",
+    "results/near_circle_slope_curvature_profiles.csv": "caa8bf0ca0f48b0a78aad674096b2d16bdf77e5db67b2bc5df194f1ff8e2ca06",
+    "results/near_circular_turnback_events.csv": "ce909b9828c4323cfe3695780c6b79f1ce3fec1c0ef9a8e4ec47bcafabda4451",
+    "results/original__shared__circularity_four_view_closure_thresholds.png": "036c7967075fe8cb726c09ee00a6f016ebac76838562dcf31782af246fe75f1d",
+    "results/original__shared__circularity_vs_plane_speed_trajectory.png": "b1b217925bca54d9410ff0b70f36a6a98b4e2d3c504051bea5898d2513eb66b7",
+    "results/original__shared__near_circle_conditioning.png": "ed846fc1411480e9d236aae5ad0826e09067be55401f4164198bf06443fa2f90",
+    "results/original__shared__near_circular_dwell_intervals.png": "fbef2fbe97c66e1b1a1bd03e2c4cb97ec747a8440d2d22fbd8786703c954f060",
+    "results/original__shared__nested_sampling_raw_circularity.png": "f588ce1764ddab4b51314d412b1d75e44dc8637e5263018db0e6fc4962232f1c",
+    "results/original__shared__projection_turnback_vs_model_5d_transport.png": "42ad1932c06e8110374babc2a93513ffe035dd3dc03693cd7cd6c76df8a00c6c",
+    "results/original__shared__tilt_00deg__turnback_slope_curvature.png": "8c853655d06cb61c1b146f0f94b7731e7c19a252af219fdea069e77de381a779",
+    "results/original__shared__tilt_90deg__turnback_slope_curvature.png": "b5572b5f330dafa96c47dbad59006f5d26436a46ac753290eeb6505eedc186fb",
+    "results/original_autonomous_reference_view_circularity_comparison.png": "abb56ed3fad037f210f5d18b9f37436547b74e9b3f72902d7a727061199e76e8",
+    "results/report.json": "f2434d75634473b9fa4f69536b48d97e0efaa3865366deb614d368957f2713b3",
+    "results/view_grid_closure_summary.csv": "e396e641a6cff37c077cb0989f291cb87675502dfbcecf375352faf4b391ef83"
+  }
+}

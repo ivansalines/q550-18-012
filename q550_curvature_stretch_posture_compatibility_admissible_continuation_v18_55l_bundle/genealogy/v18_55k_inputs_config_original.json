@@ -1,0 +1,41 @@
+{
+  "version": "v18.55k",
+  "parent_j_filename": "v18_55j_authenticated_local_diagnostic_sendback.zip",
+  "parent_j_sha256": "31fa2e13ad3b503102c941827b455b044ad26ae40775acb6426a0d6052a83ffd",
+  "parent_h_filename": "v18_55h_fix1_authenticated_server_sendback.zip",
+  "parent_h_sha256": "abb888f7ea2dc1a33e82c3c264d8129fc33df7802e8653c8ae293e2f99c517fe",
+  "cases": [
+    "original__shared",
+    "autonomous__autonomous"
+  ],
+  "sampling_grids": [
+    129,
+    257,
+    513
+  ],
+  "views": [
+    "tilt_00deg",
+    "tilt_15deg",
+    "tilt_30deg",
+    "tilt_90deg"
+  ],
+  "smoothing_scales_xi": [
+    0.1,
+    0.18,
+    0.3
+  ],
+  "circularity_thresholds": [
+    0.9,
+    0.95,
+    0.97,
+    0.99
+  ],
+  "peak_min_prominence": 0.012,
+  "event_circularity_floor": 0.8,
+  "event_min_distance_xi": 0.75,
+  "edge_guard_xi": 0.36,
+  "director_gap_ratio_threshold": 0.08,
+  "elastic_field_identifiability": false,
+  "physical_minimum_available": false,
+  "re_integrate_physical_trajectory": false
+}
