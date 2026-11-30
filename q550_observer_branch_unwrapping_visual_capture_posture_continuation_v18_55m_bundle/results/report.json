@@ -1,0 +1,65 @@
+{
+  "classification": "OBSERVER_BRANCH_UNWRAPPING_AND_VISUAL_POSTURE_CAPTURE_DIAGNOSTIC_ONLY",
+  "nodes_total": 1798,
+  "input_provenance": "v18.55l authenticated server results, v18.55i authenticated physical projection outputs",
+  "model_integration_run": false,
+  "case_summary": {
+    "original__shared": {
+      "max_abs_parent_l_ratio_replay_residual": 8.394337623895964e-07,
+      "max_4_view_relation_residual": 1.4109349690952686e-15,
+      "global_optimizer_branch_switch_intervals": [
+        {
+          "xi_left": 16.1875,
+          "xi_right": 16.203125000000004
+        },
+        {
+          "xi_left": 20.140625000000004,
+          "xi_right": 20.15625
+        }
+      ],
+      "periodic_seam_intervals": [
+        {
+          "xi_left": 22.0,
+          "xi_right": 22.015625
+        },
+        {
+          "xi_left": 22.078125,
+          "xi_right": 22.09375
+        }
+      ],
+      "max_circularity": 0.9738241125316315
+    },
+    "autonomous__autonomous": {
+      "max_abs_parent_l_ratio_replay_residual": 8.427851626580107e-07,
+      "max_4_view_relation_residual": 1.280973189656179e-15,
+      "global_optimizer_branch_switch_intervals": [
+        {
+          "xi_left": 16.1875,
+          "xi_right": 16.203125000000004
+        },
+        {
+          "xi_left": 20.140625000000004,
+          "xi_right": 20.15625
+        }
+      ],
+      "periodic_seam_intervals": [
+        {
+          "xi_left": 22.0,
+          "xi_right": 22.015625
+        },
+        {
+          "xi_left": 22.078125,
+          "xi_right": 22.09375
+        }
+      ],
+      "max_circularity": 0.9738232448970014
+    }
+  },
+  "scientific_limits": [
+    "Angle is observer optimum, not a physical material posture angle.",
+    "Branches are global argmax choices; global-optimizer exchange is not physical state jump.",
+    "0 degrees and 180 degrees denote the same unoriented observer plane.",
+    "One physical model-derived 5D plane has multiple possible observer views.",
+    "No material elastic forces, stresses, energy minima, or causes established."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": "v18.55l",
+  "hash_algorithm": "sha256",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "68e149bc76db047a10906125ea53dbf942506eb355c9f20138d86ab603301969",
+    "results/admissible_5d_plane_four_view_completion.csv": "ace525a94c9069483063d41cdc234fc216e0037f330849bf5a5acefa0bff3e64",
+    "results/autonomous__autonomous__anisotropy_gap_phase_portrait.png": "c3b40b272f4fe8451e665758b7933c1e4c926d452ea4de20cafa28a5c38177d6",
+    "results/autonomous__autonomous__curve_speed_curvature_posture.png": "82e95a29339d254337b74eae50c182c38ff6b645e34d6216c6fdee7ed80abddc",
+    "results/autonomous__autonomous__four_view_rank2_admissibility.png": "0677ce7440e3735b88ee4f0dcbbbb4b1894763253f7a3b2a57380c9dca186f40",
+    "results/autonomous__autonomous__necessary_circle_reachability_and_rate_bound.png": "ae0c177c3258ac46f9bcf98a2237670439b0c822917932ad7c76c92c0dce3c67",
+    "results/autonomous__autonomous__observer_family_circle_optimization.png": "b13f851e6e61ff60ee03578cd2cd19af4a8eafece63f9e960d4b41d4a2bb8241",
+    "results/autonomous__autonomous__tangential_normal_vs_model_amplitude_spin.png": "76e9922961644a7a18c086d64064faaced2d02e3018f93d94403c0ea456c1441",
+    "results/near_circle_event_curvature_stretch_posture_compatibility.csv": "b6166b38c0ec0e14a672d67b28823334ee94d58e1a69d4aa34b92319089628ec",
+    "results/observer_family_circularity_and_algebraic_residuals.csv": "c8eb3e46b2bc5a6db7f623133ab7171e5a8ca62b388477b01b1d8031038da80e",
+    "results/original__shared__anisotropy_gap_phase_portrait.png": "065f72a6d1f4d805737d45b1d9a6bf40c32050b417e0214423f90fc89981cb4c",
+    "results/original__shared__curve_speed_curvature_posture.png": "876e670fc713d050b5388607a71aca02aef3aabd326fe0c35e33f387f9ec117b",
+    "results/original__shared__four_view_rank2_admissibility.png": "c2f96f58ec0a8e3125ef4ef7337b45ee710068acf8080bb02a61d4377f3fee29",
+    "results/original__shared__necessary_circle_reachability_and_rate_bound.png": "ba222884be0998f45815f8aad01280f08c21ef2796a8c488a9603213211aa89a",
+    "results/original__shared__observer_family_circle_optimization.png": "cfbdbc24c37868df4f605b45458fb217625772009d2ed97412fe827ffcab0d74",
+    "results/original__shared__tangential_normal_vs_model_amplitude_spin.png": "8aa93d3e1c8af9f83d7dd5829feaaf5d125a878d0dd0e669d7e4e0d29e816f94",
+    "results/original_autonomous_view_family_compatibility_comparison.png": "1f6a99515a9fd3d217fb22b0fda84d42f283deb3c2f5ae23c7316dc4bbadada6",
+    "results/projected_curve_stretch_bending_model_posture_rates.csv": "5d37c831398011a780595269e2edb8b75f805981fda00723c6a21a141f396322",
+    "results/report.json": "67f352ef7663cbdad9dbe7f6bee700c73050f50f5e613610b6671e9990e03937"
+  }
+}

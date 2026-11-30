@@ -1,0 +1,31 @@
+{
+  "version": "v18.55m",
+  "hash_algorithm": "sha256",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "d13bf8c59a2d410fbf31ada67619e8bf4e6b0e5078207cda50eb90abc394431c",
+    "results/autonomous__autonomous__circularity_vs_unwrapped_tilt.png": "dd3a28b998bdf221cfdf32d301fc5c1eb143d80284cabb871f751852013de931",
+    "results/autonomous__autonomous__event_windows_xi16_xi20_xi22.png": "3d30dab15bea5b51d8754f482c8aa08f7acafc437cf7589cef5c74eea64cea44",
+    "results/autonomous__autonomous__observer_branch_vs_model_posture_rates.png": "1e4d5cb4e8772a08b5a7afc0fed09ab8267e04f7f0c106951abbd26d650c10b4",
+    "results/autonomous__autonomous__observer_competing_peak_margin.png": "6d5bbb4422bb28d369d3cebb3b0ac6789263c1413aa8309860a0dc8c9c764e61",
+    "results/autonomous__autonomous__observer_objective_landscape_all_180deg.png": "265d5eed82cd2dfb008d3996d0756fe8d8d4abac2b6883ec7a68604da6273b67",
+    "results/autonomous__autonomous__optimal_tilt_wrapped_vs_unwrapped.png": "724f4dfeab805bd5af8f3f9889f11de524415e6712455042b4a24f32baa28b96",
+    "results/autonomous__autonomous__peak_landscapes_at_xi16_xi20_xi22.png": "ef08bf2890d09b1e8ecfd1f07d7d19c4007c7383b979b6f8605dc5a713a443f8",
+    "results/autonomous__autonomous__seam_ambiguity_near_xi22.png": "8c50bbc10e4c4c9bed34aae5b7b2c02ecee0bd96a4990b54710c569e5a391e2c",
+    "results/autonomous__autonomous__unwrapped_tilt_rate_and_branch_switches.png": "14cd8e06669c6ba0b1edcb419ff6e8885a9539df9e2b6185077ee736325acdf6",
+    "results/observer_branch_switch_and_seam_events.csv": "181e9f668a66c9531af24b2d6f0f8d81cdf91988a655553658d53699687a07e0",
+    "results/observer_branch_unwrapped_profile.csv": "045c6d1ddd61949470e3fb5388323eae0a4819fcf9e2f5c2797ab51d16704ba4",
+    "results/observer_seam_and_competing_maxima_ambiguity.csv": "937ef6a0b996e24d5e785cc16b26ce1f49385388c1c30dc3b6c8bea65d6b7848",
+    "results/original__shared__circularity_vs_unwrapped_tilt.png": "14b3492f1652587d7e8294906aa983003a9bed17139d11961c3c39f04eaf45d7",
+    "results/original__shared__event_windows_xi16_xi20_xi22.png": "263dd9cbb375767ee77fc3a39aacac388e07f2e60c85d2c78bb425e889a2c300",
+    "results/original__shared__observer_branch_vs_model_posture_rates.png": "2764eaf8dbf1e5d4994c7a0314e062f319535b7d6d2722d423732910337bce69",
+    "results/original__shared__observer_competing_peak_margin.png": "730014886d693cef108f753655435ded39136caf02383d089d5900fb0566d6c9",
+    "results/original__shared__observer_objective_landscape_all_180deg.png": "e08be6a64a69128ae6406c5b26bcfb1e5efb84dc9b40fe4bb294b0ce79e89dbc",
+    "results/original__shared__optimal_tilt_wrapped_vs_unwrapped.png": "690c6ad777f59a6d7eda20b0a2e58c7e3161109bbee4ff0fbe89eb605852c9c2",
+    "results/original__shared__peak_landscapes_at_xi16_xi20_xi22.png": "98e5f58544e7c7e935d0306f38a137c6236711cdd5051f0cd0d385e8efa3ed0f",
+    "results/original__shared__seam_ambiguity_near_xi22.png": "5bcf11d8beed07e79e859d56ba4a4fa713b6e78cdc6dd9952e8e0ddb817efbec",
+    "results/original__shared__unwrapped_tilt_rate_and_branch_switches.png": "f9d723d2b929b99c31ed35096d387e2a4aa5785ee97cdce41958b2cbd64f5a3f",
+    "results/original_autonomous_observer_branch_comparison.png": "660774c2da20c6cfa6cec26e15773eae00c43cf81a6835dcbb5ea1f8847ca9b3",
+    "results/report.json": "e2d76a81b72698da62f94c088f4ff7d2266061f3f8973a1579a125e346eb5a1f",
+    "results/visual_capture_event_classification.csv": "4adbd1da034c862277890f1cf5c069f1a7decd7460ed9a0d1a3167d9539a0cba"
+  }
+}

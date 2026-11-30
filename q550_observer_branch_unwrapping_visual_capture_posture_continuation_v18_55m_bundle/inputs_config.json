@@ -1,0 +1,43 @@
+{
+  "branch_switch_angle_deg": 25,
+  "cases": [
+    "original__shared",
+    "autonomous__autonomous"
+  ],
+  "event_windows": {
+    "A_after_16": [
+      15.8,
+      16.6
+    ],
+    "B_after_20": [
+      19.8,
+      20.8
+    ],
+    "C_near_22": [
+      21.85,
+      22.4
+    ]
+  },
+  "material_elastic_stress_identified": false,
+  "no_new_model_integration": true,
+  "optimizer_grid_steps": 720,
+  "parent_i_nested_path_in_l_source": "inputs/v18_55i_authenticated_server_sendback.zip",
+  "parent_i_sha256_from_l_source": "161218187a1406ca9b1c1a6068f31b58ffa120631574ba87e447dd7540bb4708",
+  "parent_l_server_filename": "v18_55l_authenticated_server_sendback.zip",
+  "parent_l_server_sha256": "42adcd7887dfe0757f22b8d5799b9e1336f0f5ea59adb0744ed9e112fd2bc4d0",
+  "parent_l_source_filename": "v18_55l_authenticated_source_bundle.zip",
+  "parent_l_source_sha256": "17ef9fefce003730ac29e976b9f592115002ae56c63432dfe44ef0e080f91410",
+  "physical_frame_input_is_parent_l_model_derived_5d": true,
+  "primary_nodes": 513,
+  "sampling_grids": [
+    129,
+    257,
+    513
+  ],
+  "seam_nearby_displacement_deg": 5,
+  "seam_raw_jump_deg": 150,
+  "strict_l_ratio_replay_tol": 0.0001,
+  "strict_l_reference_replay_tol": 1e-10,
+  "two_peak_competition_tol": 0.03,
+  "version": "v18.55m"
+}

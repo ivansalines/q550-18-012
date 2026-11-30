@@ -1,0 +1,23 @@
+{
+  "version": "v18.55m",
+  "hash_algorithm": "sha256",
+  "files": {
+    "PARENT_PROVENANCE.md": "a082b4f42950076e4d391af1b5d131458a83161ef6e3a2d31b5d074d6bf7a8ea",
+    "README.md": "ccb9ecb3c306fa91745ba9ec6a83b9e7a13b35b795959ae494353f404f7d0bf5",
+    "SCIENTIFIC_DECISION_RULES.md": "08bcbd0f685c9eb02031dbcc895dd3057d271755af2348e641d9db0d5d138c83",
+    "genealogy/v18_55l_OUTPUT_MANIFEST.json": "1de389a6d203422b0813c7e72ca49eda10b15e1cb873f21650146be981637962",
+    "genealogy/v18_55l_PARENT_PROVENANCE.md": "3647b87df6ff0e062bd6d6a5b6cc06f8600864f014c445487cf0dc76c43c396b",
+    "genealogy/v18_55l_README.md": "07fef9cad9a75aa614c35d06133a1f36068928a7b136bf7bd3b5debdafde7bee",
+    "genealogy/v18_55l_SCIENTIFIC_DECISION_RULES.md": "50651ddeb41703fddd6a68e0b2b9721458d74a6593de049155bdaecfa0044b78",
+    "genealogy/v18_55l_SOURCE_MANIFEST.json": "953ceafc48c36aee706b0e2209752d2b65bbd78e0e9221febdb6f4d017b8c1b2",
+    "inputs/v18_55l_authenticated_server_sendback.zip": "42adcd7887dfe0757f22b8d5799b9e1336f0f5ea59adb0744ed9e112fd2bc4d0",
+    "inputs/v18_55l_authenticated_source_bundle.zip": "17ef9fefce003730ac29e976b9f592115002ae56c63432dfe44ef0e080f91410",
+    "inputs_config.json": "bf178cfb5928d4913b8db6c0e445168faa56554e6ffa8b01f17578463539cb63",
+    "requirements.txt": "eae9e6a772ab935b3825bfe6a303ce33a01a1ee92f5f88d55dcc17cfc0f6beed",
+    "scripts/create_output_manifest_v18_55m.py": "17f06d1196c9d6a2efda38a5135e12fdb56fb228ffd75d64cba0f771585e842a",
+    "scripts/package_sendback_v18_55m.py": "c64141962b5aa5dc78699dfb71a315548c6157f8e98eed0d0c7ad55bc33c586f",
+    "scripts/run_audit_v18_55m.py": "068690cbef22ef88e00f200e9d92f257d43de67783961d41e2be59b5d60cffc0",
+    "scripts/run_on_server_v18_55m.sh": "d8c4456121349a163bbddde66324090c2daf712b32a2f95ecc34418a981fb0bb",
+    "scripts/verify_manifest_v18_55m.py": "dfa705523ce0c699eb7863cec987f58123eef2a5298cc285fe3dd3922f6add95"
+  }
+}

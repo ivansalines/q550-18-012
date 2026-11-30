@@ -1,0 +1,62 @@
+SOURCE_MANIFEST.json PASS 17
+V1855M_SYNTHETIC_SEAM_BRANCH_RANK2_GAUGE_NEGATIVE_CONTROL_PASS
+V1855M_AUTHENTIC_L_SOURCE_PASS 84
+V1855M_AUTHENTIC_L_SERVER_PASS 19
+V1855M_AUTHENTIC_I_OUTPUT_PASS 20
+V1855M_VERIFIED_RESULT {
+  "original__shared": {
+    "max_abs_parent_l_ratio_replay_residual": 8.394337623895964e-07,
+    "max_4_view_relation_residual": 1.4109349690952686e-15,
+    "global_optimizer_branch_switch_intervals": [
+      {
+        "xi_left": 16.1875,
+        "xi_right": 16.203125000000004
+      },
+      {
+        "xi_left": 20.140625000000004,
+        "xi_right": 20.15625
+      }
+    ],
+    "periodic_seam_intervals": [
+      {
+        "xi_left": 22.0,
+        "xi_right": 22.015625
+      },
+      {
+        "xi_left": 22.078125,
+        "xi_right": 22.09375
+      }
+    ],
+    "max_circularity": 0.9738241125316315
+  },
+  "autonomous__autonomous": {
+    "max_abs_parent_l_ratio_replay_residual": 8.427851626580107e-07,
+    "max_4_view_relation_residual": 1.280973189656179e-15,
+    "global_optimizer_branch_switch_intervals": [
+      {
+        "xi_left": 16.1875,
+        "xi_right": 16.203125000000004
+      },
+      {
+        "xi_left": 20.140625000000004,
+        "xi_right": 20.15625
+      }
+    ],
+    "periodic_seam_intervals": [
+      {
+        "xi_left": 22.0,
+        "xi_right": 22.015625
+      },
+      {
+        "xi_left": 22.078125,
+        "xi_right": 22.09375
+      }
+    ],
+    "max_circularity": 0.9738232448970014
+  }
+}
+V1855M_FULL_AUTHENTIC_DIAGNOSTIC_PASS 1798 24
+V1855M_OUTPUT_MANIFEST_WRITTEN 25
+V1855M_SENDBACK_WRITTEN /root/elab1/hysteresis/q550_observer_branch_unwrapping_visual_capture_posture_continuation_v18_55m_bundle_server_sendback.zip 3878557
+SOURCE_MANIFEST.json PASS 17
+OUTPUT_MANIFEST.json PASS 25
