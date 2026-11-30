@@ -1,0 +1,31 @@
+{
+  "version": "v18.55j",
+  "hash_algorithm": "sha256",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "02bbdcaaed3c839bd78a716cf449e8b8a63491414fd61b20c161c23cbf2f37a1",
+    "results/autonomous__autonomous__circularity_four_views.png": "27e681031f63b3f7decf6549840cef341980b8b563baf219c180718cf9705af0",
+    "results/autonomous__autonomous__circularity_grid_convergence.png": "79b44a9e6d562f16afa304cd6137e99006055cb76e3a366e2804ea1a888ee4b0",
+    "results/autonomous__autonomous__circularity_pitch_coupling.png": "57b5e7d494691eae9988982cfeaeb89a5c80b2160fba40400071a5a35073a5f9",
+    "results/autonomous__autonomous__director_conditioning.png": "525c3aba916ec148205fbc2cfe331ccbe37972c337ae0b66d943313fd9d90d6e",
+    "results/autonomous__autonomous__gram_motion_four_views.png": "63d42fe6afcfea00bcae39246e76c29d35c5981225072bd001394fe55c8efae3",
+    "results/autonomous__autonomous__observational_shape_events.png": "935d483cea699878aea4b134d873c9da756f42081a651e5eb8f6878c4c9b9add",
+    "results/autonomous__autonomous__pitch_rate_conditioned.png": "13980f7fef9d65abfa8488f6438cc901cdcd731d749f6cefcd4fe6a5731d3ce0",
+    "results/autonomous__autonomous__two_view_pitching_silhouette_gallery.png": "c81910dace5917f9ee023174f94e5dcd0622ac9d74b88e9c485f48c3c2f17673",
+    "results/branch_comparison_reference_circularity.png": "2d04cae2a31665027b443828235639d10986a9e4e8300b3adf4a911e658c72e6",
+    "results/circularity_grid_convergence.csv": "53b508bc8d8e1429cb17b5d9c08f5cd47ec110497da69607ac2f25e853bb9e49",
+    "results/inherited_i_projection_basis_five_d.csv": "7eabd1863468415bd87f4bdaeba63f8bfb3519b35da1a54a3186ec56c3dea4e5",
+    "results/inherited_i_projective_aliasing_controls.csv": "a0ae395722930051c1bf97668afa335af59b9ff6d6235bde736a6d65c1763780",
+    "results/observational_circularity_events.csv": "58d498f0d0a9374d605f2754a006b89ad1348d2af3fa7b14d101c332a4de94a9",
+    "results/original__shared__circularity_four_views.png": "67adfbd2cdb83678c4eed29275f3adff8329def4b144ba3ffc2df4843d22584e",
+    "results/original__shared__circularity_grid_convergence.png": "f4de377ce9ba109dc0b2f72e903314c6fceaa15446109bd1994258b8f5be6597",
+    "results/original__shared__circularity_pitch_coupling.png": "c5d025a27706942a86c395e78997782845643b02917d469604b7e6d77006ef86",
+    "results/original__shared__director_conditioning.png": "c84ef0ae349f87dfb4b4a5daaceaa55c84cc782e35c313fdbe6093f82bd623f1",
+    "results/original__shared__gram_motion_four_views.png": "11e1456b6fa9123641d392ba61cefac78bef65aeb9ebe8ab8e6fdb3a59e66ed5",
+    "results/original__shared__observational_shape_events.png": "04d47aa885b689418a82ce83cb2db818e8e1f7f10111f370582270b919c8340e",
+    "results/original__shared__pitch_rate_conditioned.png": "9966112709be09a9c7718fc63082c88c61eedc120d747a9860915cb3649c50b5",
+    "results/original__shared__two_view_pitching_silhouette_gallery.png": "40d8505d68fe78e577c228a27e763a79d75ad5bd5a56eda35f7d737f7c0d8591",
+    "results/projected_shape_and_conditioned_pitch_profiles.csv": "6974cc2ddcf9fc042e2d52bd12d2ef723afbe8c75a544f6c6d5d806e845c5d65",
+    "results/report.json": "6b229629810c83d58a45e232e449740920d34ad37315216d40d79670d6e0eca9",
+    "results/view_and_grid_shape_summary.csv": "a62384a192a8c0d25168d64b7313c64497bcaa1e885b9c5258ff28a3d3a01a64"
+  }
+}

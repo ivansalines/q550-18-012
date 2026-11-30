@@ -1,0 +1,40 @@
+{
+  "version": "v18.55j",
+  "classification": "PROJECTED_CIRCULARITY_PITCHING_AND_ANISOTROPY_NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_v18_55i_outputs_authenticated": true,
+  "source_physics": "model-generated 5D projector restricted to observer 2D display planes",
+  "physical_sphere_identified": false,
+  "physical_oloid_identified": false,
+  "material_pitch_identified": false,
+  "moving_admissible_geometric_minimum_identified": false,
+  "variational_minimum_test": "NOT_IDENTIFIABLE_FROM_PROJECTED_GRAM_DATA__REQUIRES_EXPLICIT_FUNCTIONAL_AND_CONSTRAINT_FAMILY",
+  "diagnostic_records": [
+    {
+      "case": "original__shared",
+      "reference_max_circularity": 0.9724418626785445,
+      "orthogonal_view_max_circularity": 0.3880484503131826,
+      "reference_near_circular_fraction": 0.253411306042885,
+      "orthogonal_near_circular_fraction": 0.0,
+      "max_circularity_view_spread": 0.5843934123653619,
+      "masked_director_fraction_reference": 0.2085769980506823,
+      "near_circle_event_count_reference_sigma018": 1
+    },
+    {
+      "case": "autonomous__autonomous",
+      "reference_max_circularity": 0.9724402383721786,
+      "orthogonal_view_max_circularity": 0.3879696208235979,
+      "reference_near_circular_fraction": 0.253411306042885,
+      "orthogonal_near_circular_fraction": 0.0,
+      "max_circularity_view_spread": 0.5844706175485808,
+      "masked_director_fraction_reference": 0.2085769980506823,
+      "near_circle_event_count_reference_sigma018": 1
+    }
+  ],
+  "limitations": [
+    "Near-circular projected ellipses make director angle unreliable; gated rates are display diagnostics.",
+    "Circularity 2D is not sphericity 3D; oval/round shadows cannot establish oloid transition.",
+    "Apparent geometric minima/maxima of circularity are observational extrema, not physical variational minimizers.",
+    "Input views and nested grids come from the SAME inherited model trajectory; equal values at common nodes are exact sampling agreement, not independent physical convergence.",
+    "No claim of elasticity, viscous constitutive law, dissipation, contact, material rolling, or constrained energy minimum."
+  ]
+}
