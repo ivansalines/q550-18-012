@@ -1,0 +1,61 @@
+{
+  "version": "v18.55k",
+  "classification": "PROJECTIVE_NEAR_CIRCULAR_TURNBACK_AND_MODEL_FRAME_CONTEXT_NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_j_authentication": "passed",
+  "parent_h_authentication": "passed",
+  "parent_j_provenance": "authenticated LOCAL re-evaluation from genuine server v18.55i, not independent j server sendback",
+  "results": [
+    {
+      "case": "original__shared",
+      "reference_view_raw_max": 0.9724418626785444,
+      "reference_view_max_xi": 22.265625,
+      "reference_view_min_deficit": 0.027558137321455622,
+      "orthogonal_view_raw_max": 0.3880484503131826,
+      "reference_vs_orthogonal_max_difference": 0.5843934123653618,
+      "reference_interior_peaks_sigma018": [
+        {
+          "xi": 18.421875,
+          "raw_circularity": 0.9521441288040302,
+          "stable_nested_grids": true,
+          "plane_speed": 0.7853066871847089,
+          "delta_plane_speed_across_0p6xi": 0.007912473213351423
+        }
+      ]
+    },
+    {
+      "case": "autonomous__autonomous",
+      "reference_view_raw_max": 0.9724402383721786,
+      "reference_view_max_xi": 22.265625,
+      "reference_view_min_deficit": 0.027559761627821366,
+      "orthogonal_view_raw_max": 0.3879696208235979,
+      "reference_vs_orthogonal_max_difference": 0.5844706175485808,
+      "reference_interior_peaks_sigma018": [
+        {
+          "xi": 18.421875,
+          "raw_circularity": 0.9521441140238412,
+          "stable_nested_grids": true,
+          "plane_speed": 0.7853187134112019,
+          "delta_plane_speed_across_0p6xi": 0.007909682800632756
+        }
+      ]
+    }
+  ],
+  "figure_count": 17,
+  "decision": {
+    "2d_circular_closure_observed": "no exact circle in sampled chosen views",
+    "near_circular_turnbacks_observed": "yes where nonboundary smoothed maxima survive criteria",
+    "physical_avoidance_or_repulsion": "NOT IDENTIFIED",
+    "elastic_field_redirection": "NOT IDENTIFIED",
+    "variational_moving_minimum": "NOT TESTED",
+    "new_physical_integration": "NONE; inherited model trajectory only"
+  },
+  "limitations": [
+    "Interior local maxima of circularity necessarily have opposite left/right slopes; this cannot demonstrate repulsion.",
+    "c<1 on a sampled 2D view cannot prove an inaccessible circular state or an energy barrier.",
+    "View-dependent 2D ellipse circularity is not physical 3D sphericity or an intrinsic 5D plane invariant.",
+    "Near-circular axis orientation is ill-conditioned, so pitch jumps near the eigengap floor are masked.",
+    "Inferred plane_speed, spin, b_normal_rate are geometric/model-frame diagnostics, NOT elastic stress/tension or material constitutive forces.",
+    "Same parent trajectory sampled on nested grids and original/autonomous branches does not give independent experimental replication.",
+    "No 3D material surface, independent elastic functional, constraint minimizer, or external perturbation response was supplied."
+  ]
+}
